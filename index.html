@@ -77,7 +77,6 @@
       background: #e2e8f0;
     }
 
-    /* Acordeón de sección */
     .accordion-section {
       border: 1px solid var(--border);
       border-radius: 10px;
@@ -118,14 +117,11 @@
       transform: rotate(180deg);
     }
 
-    /* Contenedor desplegable lento */
     .smooth-collapse {
       display: grid;
       grid-template-rows: 0fr;
       opacity: 0;
-      transition:
-        grid-template-rows 0.75s var(--ease-slow),
-        opacity 0.6s var(--ease-slow);
+      transition: grid-template-rows 0.75s var(--ease-slow), opacity 0.6s var(--ease-slow);
     }
 
     .smooth-collapse.is-open {
@@ -148,7 +144,6 @@
       color: var(--primary);
     }
 
-    /* Cada pregunta desplegable */
     .question-card {
       border: 1px solid #e2e8f0;
       border-radius: 8px;
@@ -189,11 +184,7 @@
       border-left: 3px solid var(--primary);
     }
 
-    input[type="text"],
-    input[type="number"],
-    input[type="file"],
-    select,
-    textarea {
+    input[type="text"], input[type="number"], input[type="file"], select, textarea {
       width: 100%;
       padding: 10px;
       border: 1px solid var(--border);
@@ -203,10 +194,7 @@
       font-family: inherit;
     }
 
-    input[type="text"]:focus,
-    input[type="number"]:focus,
-    select:focus,
-    textarea:focus {
+    input[type="text"]:focus, input[type="number"]:focus, select:focus, textarea:focus {
       outline: none;
       border-color: var(--primary);
       box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
@@ -227,9 +215,7 @@
       gap: 10px;
     }
 
-    /* Cuadraditos redondos para checkboxes y radios */
-    input[type="checkbox"],
-    input[type="radio"] {
+    input[type="checkbox"], input[type="radio"] {
       appearance: none;
       -webkit-appearance: none;
       width: 20px;
@@ -242,21 +228,15 @@
       place-content: center;
       cursor: pointer;
       margin: 0;
-      transition:
-        background-color 0.25s var(--ease-slow),
-        border-color 0.25s var(--ease-slow),
-        transform 0.25s var(--ease-slow),
-        box-shadow 0.25s var(--ease-slow);
+      transition: background-color 0.25s var(--ease-slow), border-color 0.25s var(--ease-slow), transform 0.25s var(--ease-slow), box-shadow 0.25s var(--ease-slow);
     }
 
-    input[type="checkbox"]:hover,
-    input[type="radio"]:hover {
+    input[type="checkbox"]:hover, input[type="radio"]:hover {
       border-color: var(--primary);
       background-color: #eff6ff;
     }
 
-    input[type="checkbox"]:focus-visible,
-    input[type="radio"]:focus-visible {
+    input[type="checkbox"]:focus-visible, input[type="radio"]:focus-visible {
       outline: none;
       border-color: var(--primary);
       box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
@@ -282,14 +262,12 @@
       transition: transform 0.25s var(--ease-slow);
     }
 
-    input[type="checkbox"]:checked,
-    input[type="radio"]:checked {
+    input[type="checkbox"]:checked, input[type="radio"]:checked {
       background-color: var(--primary);
       border-color: var(--primary);
     }
 
-    input[type="checkbox"]:checked::before,
-    input[type="radio"]:checked::before {
+    input[type="checkbox"]:checked::before, input[type="radio"]:checked::before {
       transform: scale(1);
     }
 
@@ -336,14 +314,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .smooth-collapse,
-      .chevron,
-      .accordion-trigger,
-      .question-trigger,
-      input[type="checkbox"],
-      input[type="radio"],
-      input[type="checkbox"]::before,
-      input[type="radio"]::before {
+      .smooth-collapse, .chevron, .accordion-trigger, .question-trigger, input[type="checkbox"], input[type="radio"], input[type="checkbox"]::before, input[type="radio"]::before {
         transition-duration: 0.01ms !important;
       }
     }
@@ -365,55 +336,6 @@
 
     <form action="https://formspree.io/f/maeorkjb" method="POST" enctype="multipart/form-data">
 
-      <!-- CONFIGURACIÓN DE NOMBRES COMPLETOS EN FORMSPREE Y GOOGLE SHEETS -->
-      <input type="hidden" name="_field_names[nombre]" value="1.1. ¿Cuál es su nombre completo?">
-      <input type="hidden" name="_field_names[ubicacion]" value="1.2. ¿En qué ciudad y municipio se encuentra ubicada la propiedad?">
-      <input type="hidden" name="_field_names[direccion]" value="1.3. ¿Cuál es la dirección o ubicación aproximada del lugar donde desea instalar el sistema solar?">
-      <input type="hidden" name="_field_names[tipo_inmueble]" value="1.4. ¿El inmueble es?">
-      <input type="hidden" name="_field_names[tipo_inmueble_otro]" value="1.4. Especifique el tipo de inmueble">
-      <input type="hidden" name="_field_names[propiedad_inmueble]" value="1.5. ¿El inmueble es propio o arrendado?">
-      <input type="hidden" name="_field_names[estado_construccion]" value="1.6. ¿Es una construcción terminada o todavía está en construcción?">
-      <input type="hidden" name="_field_names[numero_personas]" value="1.7. ¿Cuántas personas habitan o utilizan normalmente el inmueble?">
-
-      <input type="hidden" name="_field_names[motivo]" value="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?">
-      <input type="hidden" name="_field_names[horario_uso]" value="2.2. ¿Desea que el sistema solar funcione únicamente durante el día o también durante la noche?">
-      <input type="hidden" name="_field_names[funcionamiento_autorespaldado]" value="2.3. ¿Necesita que los equipos sigan funcionando automáticamente cuando se interrumpa el servicio eléctrico?">
-      <input type="hidden" name="_field_names[cobertura_respaldo]" value="2.4. Cuando se vaya la energía de la red, ¿desea mantener funcionando toda la vivienda o solamente algunos equipos esenciales?">
-      <input type="hidden" name="_field_names[equipos_esenciales_detalle]" value="2.4. Especifique cuáles equipos esenciales">
-      <input type="hidden" name="_field_names[prioridad_autonomia]" value="2.5. ¿Qué tanta importancia tiene para usted tener autonomía energética?">
-      <input type="hidden" name="_field_names[estrategia_inversion]" value="2.6. ¿Está buscando reducir al máximo su factura o realizar una inversión inicial moderada con un ahorro progresivo?">
-
-      <input type="hidden" name="_field_names[ongrid_prioridad]" value="3.1. ¿Su prioridad es reducir el consumo de energía facturado por la empresa prestadora del servicio?">
-      <input type="hidden" name="_field_names[ongrid_apagon]" value="3.2. ¿Está de acuerdo con que el sistema deje de suministrar energía durante un apagón, si no cuenta con respaldo adicional?">
-      <input type="hidden" name="_field_names[offgrid_sin_red]" value="3.3. ¿Necesita que la propiedad funcione sin conexión a la red eléctrica?">
-      <input type="hidden" name="_field_names[offgrid_baterias]" value="3.4. ¿Desea almacenar energía en baterías para utilizarla durante la noche y en días de baja generación solar?">
-      <input type="hidden" name="_field_names[hibrido_ahorro_baterias]" value="3.5. ¿Desea ahorrar en la factura y, al mismo tiempo, tener baterías para contar con electricidad cuando falle la red?">
-      <input type="hidden" name="_field_names[hibrido_respaldo_circuitos]" value="3.6. ¿Le interesa tener respaldo automático para determinados circuitos de la vivienda?">
-      <input type="hidden" name="_field_names[tiene_servicio]" value="3.7. ¿Actualmente tiene servicio de energía eléctrica?">
-      <input type="hidden" name="_field_names[empresa_energia]" value="3.8. ¿Qué empresa le suministra la energía?">
-      <input type="hidden" name="_field_names[tipo_servicio]" value="3.9. ¿El servicio actual es?">
-      <input type="hidden" name="_field_names[frecuencia_cortes]" value="3.10. ¿Con qué frecuencia se presentan cortes de energía eléctrica en la zona?">
-      <input type="hidden" name="_field_names[duracion_cortes]" value="3.11. ¿Cuánto duran normalmente los cortes de energía?">
-      <input type="hidden" name="_field_names[variaciones_voltaje]" value="3.12. ¿Se presentan variaciones de voltaje, bajones o picos de luz en la zona?">
-
-      <input type="hidden" name="_field_names[consumo_kwh]" value="4.1. ¿Cuál es su consumo promedio mensual de energía en kWh?">
-      <input type="hidden" name="_field_names[valor_factura]" value="4.2. ¿Cuál es el valor aproximado de su factura de energía eléctrica?">
-      <input type="hidden" name="_field_names[foto_factura]" value="4.3. Adjunte una fotografía o archivo de la última factura de energía eléctrica">
-      <input type="hidden" name="_field_names[tipo_conexion]" value="4.4. ¿El inmueble cuenta con conexión?">
-      <input type="hidden" name="_field_names[capacidad_breaker]" value="4.5. ¿Conoce la capacidad del breaker principal o taco de la propiedad?">
-      <input type="hidden" name="_field_names[distancia_tablero]" value="4.6. ¿Cuál es la distancia aproximada entre el punto propuesto para los paneles y el tablero eléctrico principal?">
-
-      <input type="hidden" name="_field_names[lugar_paneles]" value="5.1. ¿Dónde se planea instalar los paneles solares?">
-      <input type="hidden" name="_field_names[lugar_paneles_otro]" value="5.1. Especifique el lugar de instalación de los paneles">
-      <input type="hidden" name="_field_names[tipo_techo]" value="5.2. Si es en techo, ¿de qué material es?">
-      <input type="hidden" name="_field_names[tipo_techo_otro]" value="5.2. Especifique el tipo de techo">
-      <input type="hidden" name="_field_names[sombra]" value="5.3. ¿Existen sombras provocadas por árboles, edificaciones u otros elementos sobre la zona elegida?">
-      <input type="hidden" name="_field_names[espacio_equipos]" value="5.4. ¿Cuenta con un espacio techado, ventilado y protegido de la lluvia para la instalación de los equipos?">
-      <input type="hidden" name="_field_names[fotos_lugar]" value="5.5. Adjunte fotos o videos del techo o área disponible para la instalación">
-
-      <input type="hidden" name="_field_names[cuadro_cargas]" value="6.1. Cuadro de Cargas y Equipos Eléctricos">
-      <input type="hidden" name="_field_names[observaciones_adicionales]" value="6.2. Observaciones adicionales o comentarios">
-
       <!-- 1. INFORMACIÓN GENERAL -->
       <div class="accordion-section">
         <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="sec-1">
@@ -432,7 +354,7 @@
                 <div id="q-1-1" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <input type="text" name="nombre" required>
+                      <input type="text" name="1.1. ¿Cuál es su nombre completo?" required>
                     </div>
                   </div>
                 </div>
@@ -446,7 +368,7 @@
                 <div id="q-1-2" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <input type="text" name="ubicacion" required>
+                      <input type="text" name="1.2. ¿En qué ciudad y municipio se encuentra ubicada la propiedad?" required>
                     </div>
                   </div>
                 </div>
@@ -460,7 +382,7 @@
                 <div id="q-1-3" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <input type="text" name="direccion">
+                      <input type="text" name="1.3. ¿Cuál es la dirección o ubicación aproximada del lugar donde desea instalar el sistema solar?">
                     </div>
                   </div>
                 </div>
@@ -475,18 +397,18 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group" data-toggle-target="inmueble-otro" data-toggle-value="Otro">
-                        <label class="option-label"><input type="radio" name="tipo_inmueble" value="Casa"> Casa</label>
-                        <label class="option-label"><input type="radio" name="tipo_inmueble" value="Apartamento"> Apartamento</label>
-                        <label class="option-label"><input type="radio" name="tipo_inmueble" value="Finca o casa campestre"> Finca o casa campestre</label>
-                        <label class="option-label"><input type="radio" name="tipo_inmueble" value="Local comercial"> Local comercial</label>
-                        <label class="option-label"><input type="radio" name="tipo_inmueble" value="Bodega"> Bodega</label>
-                        <label class="option-label"><input type="radio" name="tipo_inmueble" value="Espacio abierto o terreno disponible"> Espacio abierto o terreno disponible</label>
-                        <label class="option-label"><input type="radio" name="tipo_inmueble" value="Otro"> Otro</label>
+                        <label class="option-label"><input type="radio" name="1.4. ¿El inmueble es?" value="Casa"> Casa</label>
+                        <label class="option-label"><input type="radio" name="1.4. ¿El inmueble es?" value="Apartamento"> Apartamento</label>
+                        <label class="option-label"><input type="radio" name="1.4. ¿El inmueble es?" value="Finca o casa campestre"> Finca o casa campestre</label>
+                        <label class="option-label"><input type="radio" name="1.4. ¿El inmueble es?" value="Local comercial"> Local comercial</label>
+                        <label class="option-label"><input type="radio" name="1.4. ¿El inmueble es?" value="Bodega"> Bodega</label>
+                        <label class="option-label"><input type="radio" name="1.4. ¿El inmueble es?" value="Espacio abierto o terreno disponible"> Espacio abierto o terreno disponible</label>
+                        <label class="option-label"><input type="radio" name="1.4. ¿El inmueble es?" value="Otro"> Otro</label>
                       </div>
                       <div id="inmueble-otro" class="smooth-collapse">
                         <div class="smooth-collapse-inner">
                           <div class="conditional-box">
-                            <input type="text" name="tipo_inmueble_otro" placeholder="Especifique el tipo de inmueble">
+                            <input type="text" name="1.4. Especifique el tipo de inmueble (Otro)" placeholder="Especifique el tipo de inmueble">
                           </div>
                         </div>
                       </div>
@@ -504,8 +426,8 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="propiedad_inmueble" value="Propio"> Propio</label>
-                        <label class="option-label"><input type="radio" name="propiedad_inmueble" value="Arrendado"> Arrendado</label>
+                        <label class="option-label"><input type="radio" name="1.5. ¿El inmueble es propio o arrendado?" value="Propio"> Propio</label>
+                        <label class="option-label"><input type="radio" name="1.5. ¿El inmueble es propio o arrendado?" value="Arrendado"> Arrendado</label>
                       </div>
                     </div>
                   </div>
@@ -521,8 +443,8 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="estado_construccion" value="Terminada"> Terminada</label>
-                        <label class="option-label"><input type="radio" name="estado_construccion" value="En construcción"> En construcción</label>
+                        <label class="option-label"><input type="radio" name="1.6. ¿Es una construcción terminada o todavía está en construcción?" value="Terminada"> Terminada</label>
+                        <label class="option-label"><input type="radio" name="1.6. ¿Es una construcción terminada o todavía está en construcción?" value="En construcción"> En construcción</label>
                       </div>
                     </div>
                   </div>
@@ -537,7 +459,7 @@
                 <div id="q-1-7" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <input type="number" name="numero_personas" min="1" placeholder="Número de personas">
+                      <input type="number" name="1.7. ¿Cuántas personas habitan o utilizan normalmente el inmueble?" min="1" placeholder="Número de personas">
                     </div>
                   </div>
                 </div>
@@ -567,12 +489,12 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="checkbox-group">
-                        <label class="option-label"><input type="checkbox" name="motivo[]" value="Reducir factura"> Reducir el valor de la factura de energía</label>
-                        <label class="option-label"><input type="checkbox" name="motivo[]" value="Respaldar cortes"> Tener electricidad cuando se vaya el servicio de energía convencional</label>
-                        <label class="option-label"><input type="checkbox" name="motivo[]" value="Independencia"> Tener independencia de la red eléctrica</label>
-                        <label class="option-label"><input type="checkbox" name="motivo[]" value="Equipos altos consumos"> Alimentar equipos específicos que consumen mucha energía</label>
-                        <label class="option-label"><input type="checkbox" name="motivo[]" value="Sin red"> Contar con energía en un terreno o espacio donde no llega la red eléctrica</label>
-                        <label class="option-label"><input type="checkbox" name="motivo[]" value="Combinacion"> Una combinación de las anteriores</label>
+                        <label class="option-label"><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?[]" value="Reducir factura"> Reducir el valor de la factura de energía</label>
+                        <label class="option-label"><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?[]" value="Respaldar cortes"> Tener electricidad cuando se vaya el servicio de energía convencional</label>
+                        <label class="option-label"><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?[]" value="Independencia"> Tener independencia de la red eléctrica</label>
+                        <label class="option-label"><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?[]" value="Equipos altos consumos"> Alimentar equipos específicos que consumen mucha energía</label>
+                        <label class="option-label"><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?[]" value="Sin red"> Contar con energía en un terreno o espacio donde no llega la red eléctrica</label>
+                        <label class="option-label"><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?[]" value="Combinacion"> Una combinación de las anteriores</label>
                       </div>
                     </div>
                   </div>
@@ -588,8 +510,8 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="horario_uso" value="Solo día"> Solo durante el día</label>
-                        <label class="option-label"><input type="radio" name="horario_uso" value="Día y noche (con baterías)"> Día y noche (con baterías)</label>
+                        <label class="option-label"><input type="radio" name="2.2. ¿Desea que el sistema solar funcione únicamente durante el día o también durante la noche?" value="Solo día"> Solo durante el día</label>
+                        <label class="option-label"><input type="radio" name="2.2. ¿Desea que el sistema solar funcione únicamente durante el día o también durante la noche?" value="Día y noche (con baterías)"> Día y noche (con baterías)</label>
                       </div>
                     </div>
                   </div>
@@ -605,8 +527,8 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="funcionamiento_autorespaldado" value="Sí"> Sí</label>
-                        <label class="option-label"><input type="radio" name="funcionamiento_autorespaldado" value="No"> No</label>
+                        <label class="option-label"><input type="radio" name="2.3. ¿Necesita que los equipos sigan funcionando automáticamente cuando se interrumpa el servicio eléctrico?" value="Sí"> Sí</label>
+                        <label class="option-label"><input type="radio" name="2.3. ¿Necesita que los equipos sigan funcionando automáticamente cuando se interrumpa el servicio eléctrico?" value="No"> No</label>
                       </div>
                     </div>
                   </div>
@@ -622,13 +544,13 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group" data-toggle-target="respaldo-esenciales" data-toggle-value="Solo equipos esenciales">
-                        <label class="option-label"><input type="radio" name="cobertura_respaldo" value="Toda la vivienda"> Toda la vivienda</label>
-                        <label class="option-label"><input type="radio" name="cobertura_respaldo" value="Solo equipos esenciales"> Solo equipos esenciales</label>
+                        <label class="option-label"><input type="radio" name="2.4. Cobertura de respaldo durante cortes de energía" value="Toda la vivienda"> Toda la vivienda</label>
+                        <label class="option-label"><input type="radio" name="2.4. Cobertura de respaldo durante cortes de energía" value="Solo equipos esenciales"> Solo equipos esenciales</label>
                       </div>
                       <div id="respaldo-esenciales" class="smooth-collapse">
                         <div class="smooth-collapse-inner">
                           <div class="conditional-box">
-                            <input type="text" name="equipos_esenciales_detalle" placeholder="Especifique cuáles si son solo algunos">
+                            <input type="text" name="2.4. Detalle de equipos esenciales a respaldar" placeholder="Especifique cuáles si son solo algunos">
                           </div>
                         </div>
                       </div>
@@ -646,10 +568,10 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="prioridad_autonomia" value="Muy alta"> Muy alta (prioridad principal)</label>
-                        <label class="option-label"><input type="radio" name="prioridad_autonomia" value="Alta"> Alta</label>
-                        <label class="option-label"><input type="radio" name="prioridad_autonomia" value="Media"> Media</label>
-                        <label class="option-label"><input type="radio" name="prioridad_autonomia" value="Baja"> Baja (principalmente ahorro)</label>
+                        <label class="option-label"><input type="radio" name="2.5. ¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Muy alta"> Muy alta (prioridad principal)</label>
+                        <label class="option-label"><input type="radio" name="2.5. ¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Alta"> Alta</label>
+                        <label class="option-label"><input type="radio" name="2.5. ¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Media"> Media</label>
+                        <label class="option-label"><input type="radio" name="2.5. ¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Baja"> Baja (principalmente ahorro)</label>
                       </div>
                     </div>
                   </div>
@@ -665,9 +587,9 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="estrategia_inversion" value="Reducir al máximo"> Reducir al máximo la factura (inversión mayor)</label>
-                        <label class="option-label"><input type="radio" name="estrategia_inversion" value="Inversion moderada"> Inversión inicial moderada con ahorro progresivo</label>
-                        <label class="option-label"><input type="radio" name="estrategia_inversion" value="No claro"> Aún no lo tengo claro</label>
+                        <label class="option-label"><input type="radio" name="2.6. Estrategia de inversión deseada" value="Reducir al máximo"> Reducir al máximo la factura (inversión mayor)</label>
+                        <label class="option-label"><input type="radio" name="2.6. Estrategia de inversión deseada" value="Inversion moderada"> Inversión inicial moderada con ahorro progresivo</label>
+                        <label class="option-label"><input type="radio" name="2.6. Estrategia de inversión deseada" value="No claro"> Aún no lo tengo claro</label>
                       </div>
                     </div>
                   </div>
@@ -699,8 +621,8 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="ongrid_prioridad" value="Sí"> Sí</label>
-                        <label class="option-label"><input type="radio" name="ongrid_prioridad" value="No"> No</label>
+                        <label class="option-label"><input type="radio" name="3.1. On-Grid: ¿Prioridad es reducir consumo de la red?" value="Sí"> Sí</label>
+                        <label class="option-label"><input type="radio" name="3.1. On-Grid: ¿Prioridad es reducir consumo de la red?" value="No"> No</label>
                       </div>
                     </div>
                   </div>
@@ -716,8 +638,8 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="ongrid_apagon" value="Sí"> Sí, lo acepto</label>
-                        <label class="option-label"><input type="radio" name="ongrid_apagon" value="No"> No, necesito respaldo</label>
+                        <label class="option-label"><input type="radio" name="3.2. On-Grid: ¿Acepta apágón sin energía si no hay baterías?" value="Sí"> Sí, lo acepto</label>
+                        <label class="option-label"><input type="radio" name="3.2. On-Grid: ¿Acepta apágón sin energía si no hay baterías?" value="No"> No, necesito respaldo</label>
                       </div>
                     </div>
                   </div>
@@ -734,8 +656,8 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="offgrid_sin_red" value="Sí"> Sí</label>
-                        <label class="option-label"><input type="radio" name="offgrid_sin_red" value="No"> No</label>
+                        <label class="option-label"><input type="radio" name="3.3. Off-Grid: ¿Requiere funcionar 100% sin red eléctrica?" value="Sí"> Sí</label>
+                        <label class="option-label"><input type="radio" name="3.3. Off-Grid: ¿Requiere funcionar 100% sin red eléctrica?" value="No"> No</label>
                       </div>
                     </div>
                   </div>
@@ -751,8 +673,8 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="offgrid_baterias" value="Sí"> Sí</label>
-                        <label class="option-label"><input type="radio" name="offgrid_baterias" value="No"> No</label>
+                        <label class="option-label"><input type="radio" name="3.4. Off-Grid: ¿Desea baterías para noche y días nublados?" value="Sí"> Sí</label>
+                        <label class="option-label"><input type="radio" name="3.4. Off-Grid: ¿Desea baterías para noche y días nublados?" value="No"> No</label>
                       </div>
                     </div>
                   </div>
@@ -769,8 +691,8 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="hibrido_ahorro_baterias" value="Sí"> Sí</label>
-                        <label class="option-label"><input type="radio" name="hibrido_ahorro_baterias" value="No"> No</label>
+                        <label class="option-label"><input type="radio" name="3.5. Híbrido: ¿Ahorro + baterías ante cortes de red?" value="Sí"> Sí</label>
+                        <label class="option-label"><input type="radio" name="3.5. Híbrido: ¿Ahorro + baterías ante cortes de red?" value="No"> No</label>
                       </div>
                     </div>
                   </div>
@@ -786,8 +708,8 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="hibrido_respaldo_circuitos" value="Sí"> Sí</label>
-                        <label class="option-label"><input type="radio" name="hibrido_respaldo_circuitos" value="No"> No</label>
+                        <label class="option-label"><input type="radio" name="3.6. Híbrido: ¿Respaldo automático en circuitos específicos?" value="Sí"> Sí</label>
+                        <label class="option-label"><input type="radio" name="3.6. Híbrido: ¿Respaldo automático en circuitos específicos?" value="No"> No</label>
                       </div>
                     </div>
                   </div>
@@ -804,8 +726,8 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="tiene_servicio" value="Sí"> Sí</label>
-                        <label class="option-label"><input type="radio" name="tiene_servicio" value="No"> No</label>
+                        <label class="option-label"><input type="radio" name="3.7. ¿Actualmente tiene servicio de energía eléctrica?" value="Sí"> Sí</label>
+                        <label class="option-label"><input type="radio" name="3.7. ¿Actualmente tiene servicio de energía eléctrica?" value="No"> No</label>
                       </div>
                     </div>
                   </div>
@@ -820,7 +742,7 @@
                 <div id="q-3-8" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <input type="text" name="empresa_energia" placeholder="Ej: EPM, Codensa, ESSA, etc.">
+                      <input type="text" name="3.8. ¿Qué empresa le suministra la energía?" placeholder="Ej: EPM, Codensa, ESSA, etc.">
                     </div>
                   </div>
                 </div>
@@ -835,10 +757,10 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="tipo_servicio" value="Monofásico (110V)"> Monofásico (110V)</label>
-                        <label class="option-label"><input type="radio" name="tipo_servicio" value="Bifásico (220V)"> Bifásico (220V)</label>
-                        <label class="option-label"><input type="radio" name="tipo_servicio" value="Trifásico (220V / 440V)"> Trifásico (220V / 440V)</label>
-                        <label class="option-label"><input type="radio" name="tipo_servicio" value="No estoy seguro"> No estoy seguro</label>
+                        <label class="option-label"><input type="radio" name="3.9. Tipo de conexión eléctrica actual" value="Monofásico (110V)"> Monofásico (110V)</label>
+                        <label class="option-label"><input type="radio" name="3.9. Tipo de conexión eléctrica actual" value="Bifásico (220V)"> Bifásico (220V)</label>
+                        <label class="option-label"><input type="radio" name="3.9. Tipo de conexión eléctrica actual" value="Trifásico (220V / 440V)"> Trifásico (220V / 440V)</label>
+                        <label class="option-label"><input type="radio" name="3.9. Tipo de conexión eléctrica actual" value="No estoy seguro"> No estoy seguro</label>
                       </div>
                     </div>
                   </div>
@@ -854,10 +776,10 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="frecuencia_cortes" value="Rara vez o nunca"> Rara vez o nunca</label>
-                        <label class="option-label"><input type="radio" name="frecuencia_cortes" value="1 a 2 veces al mes"> 1 a 2 veces al mes</label>
-                        <label class="option-label"><input type="radio" name="frecuencia_cortes" value="1 a 2 veces por semana"> 1 a 2 veces por semana</label>
-                        <label class="option-label"><input type="radio" name="frecuencia_cortes" value="Casi a diario"> Casi a diario</label>
+                        <label class="option-label"><input type="radio" name="3.10. Frecuencia de cortes de luz en la zona" value="Rara vez o nunca"> Rara vez o nunca</label>
+                        <label class="option-label"><input type="radio" name="3.10. Frecuencia de cortes de luz en la zona" value="1 a 2 veces al mes"> 1 a 2 veces al mes</label>
+                        <label class="option-label"><input type="radio" name="3.10. Frecuencia de cortes de luz en la zona" value="1 a 2 veces por semana"> 1 a 2 veces por semana</label>
+                        <label class="option-label"><input type="radio" name="3.10. Frecuencia de cortes de luz en la zona" value="Casi a diario"> Casi a diario</label>
                       </div>
                     </div>
                   </div>
@@ -873,10 +795,10 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="duracion_cortes" value="Menos de 1 hora"> Menos de 1 hora</label>
-                        <label class="option-label"><input type="radio" name="duracion_cortes" value="1 a 4 horas"> 1 a 4 horas</label>
-                        <label class="option-label"><input type="radio" name="duracion_cortes" value="Más de 4 horas"> Más de 4 horas</label>
-                        <label class="option-label"><input type="radio" name="duracion_cortes" value="Días completos"> Días completos</label>
+                        <label class="option-label"><input type="radio" name="3.11. Duración habitual de los cortes de energía" value="Menos de 1 hora"> Menos de 1 hora</label>
+                        <label class="option-label"><input type="radio" name="3.11. Duración habitual de los cortes de energía" value="1 a 4 horas"> 1 a 4 horas</label>
+                        <label class="option-label"><input type="radio" name="3.11. Duración habitual de los cortes de energía" value="Más de 4 horas"> Más de 4 horas</label>
+                        <label class="option-label"><input type="radio" name="3.11. Duración habitual de los cortes de energía" value="Días completos"> Días completos</label>
                       </div>
                     </div>
                   </div>
@@ -892,9 +814,9 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="variaciones_voltaje" value="Frecuentemente"> Frecuentemente</label>
-                        <label class="option-label"><input type="radio" name="variaciones_voltaje" value="Ocasionalmente"> Ocasionalmente</label>
-                        <label class="option-label"><input type="radio" name="variaciones_voltaje" value="No se presentan"> No se presentan</label>
+                        <label class="option-label"><input type="radio" name="3.12. ¿Presencia de variaciones de voltaje o picos de luz?" value="Frecuentemente"> Frecuentemente</label>
+                        <label class="option-label"><input type="radio" name="3.12. ¿Presencia de variaciones de voltaje o picos de luz?" value="Ocasionalmente"> Ocasionalmente</label>
+                        <label class="option-label"><input type="radio" name="3.12. ¿Presencia de variaciones de voltaje o picos de luz?" value="No se presentan"> No se presentan</label>
                       </div>
                     </div>
                   </div>
@@ -924,7 +846,7 @@
                 <div id="q-4-1" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <input type="number" name="consumo_kwh" placeholder="kWh / mes">
+                      <input type="number" name="4.1. Consumo promedio mensual (kWh/mes)" placeholder="kWh / mes">
                     </div>
                   </div>
                 </div>
@@ -938,7 +860,7 @@
                 <div id="q-4-2" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <input type="text" name="valor_factura" placeholder="Valor en $ COP u otra moneda">
+                      <input type="text" name="4.2. Valor aproximado de factura de energía" placeholder="Valor en $ COP u otra moneda">
                     </div>
                   </div>
                 </div>
@@ -952,7 +874,7 @@
                 <div id="q-4-3" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <input type="file" name="foto_factura" accept="image/*,.pdf">
+                      <input type="file" name="4.3. Adjunto: Foto o PDF de la factura" accept="image/*,.pdf">
                     </div>
                   </div>
                 </div>
@@ -967,10 +889,10 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="tipo_conexion" value="Monofásica"> Monofásica</label>
-                        <label class="option-label"><input type="radio" name="tipo_conexion" value="Bifásica"> Bifásica</label>
-                        <label class="option-label"><input type="radio" name="tipo_conexion" value="Trifásica"> Trifásica</label>
-                        <label class="option-label"><input type="radio" name="tipo_conexion" value="No lo sé"> No lo sé</label>
+                        <label class="option-label"><input type="radio" name="4.4. Tipo de red eléctrica instalada" value="Monofásica"> Monofásica</label>
+                        <label class="option-label"><input type="radio" name="4.4. Tipo de red eléctrica instalada" value="Bifásica"> Bifásica</label>
+                        <label class="option-label"><input type="radio" name="4.4. Tipo de red eléctrica instalada" value="Trifásica"> Trifásica</label>
+                        <label class="option-label"><input type="radio" name="4.4. Tipo de red eléctrica instalada" value="No lo sé"> No lo sé</label>
                       </div>
                     </div>
                   </div>
@@ -985,7 +907,7 @@
                 <div id="q-4-5" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <input type="text" name="capacidad_breaker" placeholder="Ej: 30A, 50A, 100A, No lo sé">
+                      <input type="text" name="4.5. Capacidad del breaker principal (Amperios)" placeholder="Ej: 30A, 50A, 100A, No lo sé">
                     </div>
                   </div>
                 </div>
@@ -999,7 +921,7 @@
                 <div id="q-4-6" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <input type="text" name="distancia_tablero" placeholder="Ej: 10 metros, 25 metros, etc.">
+                      <input type="text" name="4.6. Distancia de paneles a tablero principal" placeholder="Ej: 10 metros, 25 metros, etc.">
                     </div>
                   </div>
                 </div>
@@ -1029,16 +951,16 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group" data-toggle-target="lugar-paneles-otro-box" data-toggle-value="Otro">
-                        <label class="option-label"><input type="radio" name="lugar_paneles" value="Techo inclinado"> Techo inclinado</label>
-                        <label class="option-label"><input type="radio" name="lugar_paneles" value="Techo plano / Plancha de concreto"> Techo plano / Plancha de concreto</label>
-                        <label class="option-label"><input type="radio" name="lugar_paneles" value="Estructura en suelo / Terreno"> Estructura en suelo / Terreno</label>
-                        <label class="option-label"><input type="radio" name="lugar_paneles" value="Pérgola o estructura existente"> Pérgola o estructura existente</label>
-                        <label class="option-label"><input type="radio" name="lugar_paneles" value="Otro"> Otro</label>
+                        <label class="option-label"><input type="radio" name="5.1. Ubicación elegida para instalar paneles solares" value="Techo inclinado"> Techo inclinado</label>
+                        <label class="option-label"><input type="radio" name="5.1. Ubicación elegida para instalar paneles solares" value="Techo plano / Plancha de concreto"> Techo plano / Plancha de concreto</label>
+                        <label class="option-label"><input type="radio" name="5.1. Ubicación elegida para instalar paneles solares" value="Estructura en suelo / Terreno"> Estructura en suelo / Terreno</label>
+                        <label class="option-label"><input type="radio" name="5.1. Ubicación elegida para instalar paneles solares" value="Pérgola o estructura existente"> Pérgola o estructura existente</label>
+                        <label class="option-label"><input type="radio" name="5.1. Ubicación elegida para instalar paneles solares" value="Otro"> Otro</label>
                       </div>
                       <div id="lugar-paneles-otro-box" class="smooth-collapse">
                         <div class="smooth-collapse-inner">
                           <div class="conditional-box">
-                            <input type="text" name="lugar_paneles_otro" placeholder="Especifique el lugar de instalación">
+                            <input type="text" name="5.1. Ubicación paneles solares (Otro)" placeholder="Especifique el lugar de instalación">
                           </div>
                         </div>
                       </div>
@@ -1056,17 +978,17 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group" data-toggle-target="techo-otro-box" data-toggle-value="Otro">
-                        <label class="option-label"><input type="radio" name="tipo_techo" value="Teja de barro / Arcilla"> Teja de barro / Arcilla</label>
-                        <label class="option-label"><input type="radio" name="tipo_techo" value="Teja termoacústica / Standing seam"> Teja termoacústica / Standing seam</label>
-                        <label class="option-label"><input type="radio" name="tipo_techo" value="Zinc / Lámina metálica"> Zinc / Lámina metálica</label>
-                        <label class="option-label"><input type="radio" name="tipo_techo" value="Fibrocemento / Eternit"> Fibrocemento / Eternit</label>
-                        <label class="option-label"><input type="radio" name="tipo_techo" value="Losa de concreto / Placa"> Losa de concreto / Placa</label>
-                        <label class="option-label"><input type="radio" name="tipo_techo" value="Otro"> Otro</label>
+                        <label class="option-label"><input type="radio" name="5.2. Material del techo" value="Teja de barro / Arcilla"> Teja de barro / Arcilla</label>
+                        <label class="option-label"><input type="radio" name="5.2. Material del techo" value="Teja termoacústica / Standing seam"> Teja termoacústica / Standing seam</label>
+                        <label class="option-label"><input type="radio" name="5.2. Material del techo" value="Zinc / Lámina metálica"> Zinc / Lámina metálica</label>
+                        <label class="option-label"><input type="radio" name="5.2. Material del techo" value="Fibrocemento / Eternit"> Fibrocemento / Eternit</label>
+                        <label class="option-label"><input type="radio" name="5.2. Material del techo" value="Losa de concreto / Placa"> Losa de concreto / Placa</label>
+                        <label class="option-label"><input type="radio" name="5.2. Material del techo" value="Otro"> Otro</label>
                       </div>
                       <div id="techo-otro-box" class="smooth-collapse">
                         <div class="smooth-collapse-inner">
                           <div class="conditional-box">
-                            <input type="text" name="tipo_techo_otro" placeholder="Especifique el tipo de techo">
+                            <input type="text" name="5.2. Material del techo (Otro)" placeholder="Especifique el tipo de techo">
                           </div>
                         </div>
                       </div>
@@ -1084,9 +1006,9 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="sombra" value="Sin sombras"> Sin sombras durante todo el día</label>
-                        <label class="option-label"><input type="radio" name="sombra" value="Poca sombra"> Poca sombra en algunas horas</label>
-                        <label class="option-label"><input type="radio" name="sombra" value="Mucha sombra"> Mucha sombra parcial o constante</label>
+                        <label class="option-label"><input type="radio" name="5.3. Nivel de sombra en área de paneles" value="Sin sombras"> Sin sombras durante todo el día</label>
+                        <label class="option-label"><input type="radio" name="5.3. Nivel de sombra en área de paneles" value="Poca sombra"> Poca sombra en algunas horas</label>
+                        <label class="option-label"><input type="radio" name="5.3. Nivel de sombra en área de paneles" value="Mucha sombra"> Mucha sombra parcial o constante</label>
                       </div>
                     </div>
                   </div>
@@ -1102,9 +1024,9 @@
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
                       <div class="radio-group">
-                        <label class="option-label"><input type="radio" name="espacio_equipos" value="Sí"> Sí</label>
-                        <label class="option-label"><input type="radio" name="espacio_equipos" value="No"> No</label>
-                        <label class="option-label"><input type="radio" name="espacio_equipos" value="Se debe evaluar"> Se debe evaluar en la visita</label>
+                        <label class="option-label"><input type="radio" name="5.4. ¿Disponibilidad de espacio techado para inverters y baterías?" value="Sí"> Sí</label>
+                        <label class="option-label"><input type="radio" name="5.4. ¿Disponibilidad de espacio techado para inverters y baterías?" value="No"> No</label>
+                        <label class="option-label"><input type="radio" name="5.4. ¿Disponibilidad de espacio techado para inverters y baterías?" value="Se debe evaluar"> Se debe evaluar en la visita</label>
                       </div>
                     </div>
                   </div>
@@ -1119,7 +1041,7 @@
                 <div id="q-5-5" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <input type="file" name="fotos_lugar" accept="image/*,video/*" multiple>
+                      <input type="file" name="5.5. Adjunto: Fotos o videos del techo" accept="image/*,video/*" multiple>
                     </div>
                   </div>
                 </div>
@@ -1162,10 +1084,10 @@
                           <tbody>
                             <tr>
                               <td>Nevecon / Nevera</td>
-                              <td><input type="number" name="cuadro_nevera_cant" min="0" value="1"></td>
-                              <td><input type="text" name="cuadro_nevera_horas" placeholder="24 horas"></td>
+                              <td><input type="number" name="6.1. Nevera (Cantidad)" min="0" value="1"></td>
+                              <td><input type="text" name="6.1. Nevera (Horas uso diario)" placeholder="24 horas"></td>
                               <td>
-                                <select name="cuadro_nevera_respaldo">
+                                <select name="6.1. Nevera (¿Respaldar?)">
                                   <option value="Sí">Sí</option>
                                   <option value="No">No</option>
                                 </select>
@@ -1173,10 +1095,10 @@
                             </tr>
                             <tr>
                               <td>Aire Acondicionado</td>
-                              <td><input type="number" name="cuadro_aire_cant" min="0" placeholder="0"></td>
-                              <td><input type="text" name="cuadro_aire_horas" placeholder="Ej: 8 hrs noche"></td>
+                              <td><input type="number" name="6.1. Aire Acondicionado (Cantidad)" min="0" placeholder="0"></td>
+                              <td><input type="text" name="6.1. Aire Acondicionado (Horas uso diario)" placeholder="Ej: 8 hrs noche"></td>
                               <td>
-                                <select name="cuadro_aire_respaldo">
+                                <select name="6.1. Aire Acondicionado (¿Respaldar?)">
                                   <option value="No">No</option>
                                   <option value="Sí">Sí</option>
                                 </select>
@@ -1184,10 +1106,10 @@
                             </tr>
                             <tr>
                               <td>Lavadora / Secadora</td>
-                              <td><input type="number" name="cuadro_lavadora_cant" min="0" placeholder="0"></td>
-                              <td><input type="text" name="cuadro_lavadora_horas" placeholder="Ej: 2 hrs/día"></td>
+                              <td><input type="number" name="6.1. Lavadora o Secadora (Cantidad)" min="0" placeholder="0"></td>
+                              <td><input type="text" name="6.1. Lavadora o Secadora (Horas uso diario)" placeholder="Ej: 2 hrs/día"></td>
                               <td>
-                                <select name="cuadro_lavadora_respaldo">
+                                <select name="6.1. Lavadora o Secadora (¿Respaldar?)">
                                   <option value="No">No</option>
                                   <option value="Sí">Sí</option>
                                 </select>
@@ -1195,10 +1117,10 @@
                             </tr>
                             <tr>
                               <td>Bomba de agua / Hidroflo</td>
-                              <td><input type="number" name="cuadro_bomba_cant" min="0" placeholder="0"></td>
-                              <td><input type="text" name="cuadro_bomba_horas" placeholder="Ej: 1 hr/día"></td>
+                              <td><input type="number" name="6.1. Bomba de agua (Cantidad)" min="0" placeholder="0"></td>
+                              <td><input type="text" name="6.1. Bomba de agua (Horas uso diario)" placeholder="Ej: 1 hr/día"></td>
                               <td>
-                                <select name="cuadro_bomba_respaldo">
+                                <select name="6.1. Bomba de agua (¿Respaldar?)">
                                   <option value="Sí">Sí</option>
                                   <option value="No">No</option>
                                 </select>
@@ -1206,10 +1128,10 @@
                             </tr>
                             <tr>
                               <td>Televisores e Iluminación</td>
-                              <td><input type="number" name="cuadro_tv_cant" min="0" placeholder="0"></td>
-                              <td><input type="text" name="cuadro_tv_horas" placeholder="Ej: 5 hrs/día"></td>
+                              <td><input type="number" name="6.1. TVs e Iluminación (Cantidad)" min="0" placeholder="0"></td>
+                              <td><input type="text" name="6.1. TVs e Iluminación (Horas uso diario)" placeholder="Ej: 5 hrs/día"></td>
                               <td>
-                                <select name="cuadro_tv_respaldo">
+                                <select name="6.1. TVs e Iluminación (¿Respaldar?)">
                                   <option value="Sí">Sí</option>
                                   <option value="No">No</option>
                                 </select>
@@ -1217,10 +1139,10 @@
                             </tr>
                             <tr>
                               <td>Otros equipos (computadores, etc.)</td>
-                              <td><input type="number" name="cuadro_otros_cant" min="0" placeholder="0"></td>
-                              <td><input type="text" name="cuadro_otros_horas" placeholder="Horas"></td>
+                              <td><input type="number" name="6.1. Otros Equipos (Cantidad)" min="0" placeholder="0"></td>
+                              <td><input type="text" name="6.1. Otros Equipos (Horas uso diario)" placeholder="Horas"></td>
                               <td>
-                                <select name="cuadro_otros_respaldo">
+                                <select name="6.1. Otros Equipos (¿Respaldar?)">
                                   <option value="Sí">Sí</option>
                                   <option value="No">No</option>
                                 </select>
@@ -1242,7 +1164,7 @@
                 <div id="q-6-2" class="smooth-collapse is-open">
                   <div class="smooth-collapse-inner">
                     <div class="question-body">
-                      <textarea name="observaciones_adicionales" rows="4" placeholder="Escriba aquí cualquier detalle adicional sobre su proyecto solar..."></textarea>
+                      <textarea name="6.2. Comentarios u observaciones adicionales" rows="4" placeholder="Escriba aquí cualquier detalle adicional sobre su proyecto solar..."></textarea>
                     </div>
                   </div>
                 </div>
@@ -1258,7 +1180,6 @@
   </div>
 
   <script>
-    // Lógica para desplegar / plegar todo
     document.getElementById('expand-all')?.addEventListener('click', () => {
       document.querySelectorAll('.smooth-collapse').forEach(el => el.classList.add('is-open'));
       document.querySelectorAll('[aria-expanded]').forEach(el => el.setAttribute('aria-expanded', 'true'));
@@ -1269,7 +1190,6 @@
       document.querySelectorAll('[aria-expanded]').forEach(el => el.setAttribute('aria-expanded', 'false'));
     });
 
-    // Lógica para acordeones de sección y pregunta
     document.querySelectorAll('.accordion-trigger, .question-trigger').forEach(trigger => {
       trigger.addEventListener('click', () => {
         const targetId = trigger.getAttribute('aria-controls');
@@ -1283,7 +1203,6 @@
       });
     });
 
-    // Lógica para campos condicionales
     document.querySelectorAll('.radio-group[data-toggle-target]').forEach(group => {
       const targetId = group.getAttribute('data-toggle-target');
       const targetVal = group.getAttribute('data-toggle-value');
