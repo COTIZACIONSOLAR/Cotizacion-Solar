@@ -18,7 +18,7 @@
 
   <p id="wizard-progress" align="center">Punto 1 de 10: 1. INFORMACIÓN GENERAL DEL CLIENTE</p>
 
-  <form id="solar-form" action="https://formspree.io/f/xeakjdry" method="POST" novalidate></form>
+  <form action="https://formspree.io/f/xeakjdry" method="POST" enctype="multipart/form-data">
 
     <!-- PUNTO 1 -->
     <fieldset class="wizard-step" data-step="0">
@@ -30,17 +30,13 @@
       </p>
 
       <p>
-        <label for="departamento">1.2A. Departamento:</label><br>
-        <select id="departamento" name="1.2A. Departamento" required>
-          <option value="">Seleccione un departamento</option>
-        </select>
+        <label for="ubicacion">¿En qué ciudad y municipio se encuentra ubicada la propiedad?</label><br>
+        <input type="text" id="ubicacion" name="1.2. ¿En qué ciudad y municipio se encuentra ubicada la propiedad?" required>
       </p>
 
       <p>
-        <label for="ciudad">1.2B. Ciudad o municipio:</label><br>
-        <select id="ciudad" name="1.2B. Ciudad o municipio" required disabled>
-          <option value="">Primero seleccione un departamento</option>
-        </select>
+        <label for="direccion">1.3. ¿Cuál es la dirección o ubicación aproximada del lugar donde desea instalar el sistema solar?</label><br>
+        <input type="text" id="direccion" name="1.3. ¿Cuál es la dirección o ubicación aproximada del lugar donde desea instalar el sistema solar?">
       </p>
 
       <p>
