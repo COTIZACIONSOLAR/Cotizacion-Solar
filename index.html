@@ -3,723 +3,708 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cuestionario de Levantamiento Técnico - Sistema Solar</title>
+  <title>Levantamiento Técnico Solar - Colombia</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header align="center">
-    <h1>COTIZACION SOLAR</h1>
-    <p><b>Sistema de Energía Solar para Residencias y Pequeños Comercios</b></p>
-    <p>Por favor responda con la mayor cantidad de detalle posible. Esta información nos permite dimensionar el sistema, analizar el cuadro de cargas y preparar una cotización preliminar sin necesidad de visita inicial.</p>
+  <header>
+    <h1>Levantamiento Técnico y Cotización Solar</h1>
+    <p>Completa cada parte para evaluar tu proyecto de energía solar en Colombia.</p>
   </header>
 
-  <hr>
-
-  <p id="wizard-progress" align="center">Punto 1 de 10: 1. INFORMACIÓN GENERAL DEL CLIENTE</p>
-
-  <form action="https://formspree.io/f/maeorkjb" method="POST" enctype="multipart/form-data">
-
-    <!-- PUNTO 1 -->
-    <fieldset class="wizard-step" data-step="0">
-      <legend>1. INFORMACIÓN GENERAL DEL CLIENTE</legend>
-
-      <p>
-        <label for="nombre">1.1. ¿Cuál es su nombre completo?</label><br>
-        <input type="text" id="nombre" name="1.1. ¿Cuál es su nombre completo?" required>
-      </p>
-
-      <p>
-        <label for="ubicacion">¿En qué ciudad y municipio se encuentra ubicada la propiedad?</label><br>
-        <input type="text" id="ubicacion" name="1.2. ¿En qué ciudad y municipio se encuentra ubicada la propiedad?" required>
-      </p>
-
-      <p>
-        <label for="direccion">1.3. ¿Cuál es la dirección o ubicación aproximada del lugar donde desea instalar el sistema solar?</label><br>
-        <input type="text" id="direccion" name="1.3. ¿Cuál es la dirección o ubicación aproximada del lugar donde desea instalar el sistema solar?">
-      </p>
-
-      <p>
-        <span>1.4. ¿El inmueble es?</span><br>
-        <label><input type="checkbox" name="¿El inmueble es?" value="Casa"> Casa</label><br>
-        <label><input type="checkbox" name="¿El inmueble es?" value="Apartamento"> Apartamento</label><br>
-        <label><input type="checkbox" name="¿El inmueble es?" value="Finca o casa campestre"> Finca o casa campestre</label><br>
-        <label><input type="checkbox" name="¿El inmueble es?" value="Local comercial"> Local comercial</label><br>
-        <label><input type="checkbox" name="¿El inmueble es?" value="Bodega"> Bodega</label><br>
-        <label><input type="checkbox" name="¿El inmueble es?" value="Espacio abierto o terreno disponible"> Espacio abierto o terreno disponible</label><br>
-        <label><input type="checkbox" name="¿El inmueble es?" value="Otro"> Otro:</label>
-        <input type="text" name="1.4. ¿El inmueble es? - Otro" placeholder="Especifique">
-      </p>
-
-      <p>
-        <span>1.5. ¿El inmueble es propio o arrendado?</span><br>
-        <label><input type="checkbox" name="1.5. ¿El inmueble es propio o arrendado?" value="Propio"> Propio</label><br>
-        <label><input type="checkbox" name="1.5. ¿El inmueble es propio o arrendado?" value="Arrendado"> Arrendado</label>
-      </p>
-
-      <p>
-        <span>1.6. ¿Es una construcción terminada o todavía está en construcción?</span><br>
-        <label><input type="checkbox" name="1.6. ¿Es una construcción terminada o todavía está en construcción?" value="Terminada"> Terminada</label><br>
-        <label><input type="checkbox" name="1.6. ¿Es una construcción terminada o todavía está en construcción?" value="En construcción"> En construcción</label>
-      </p>
-
-      <p>
-        <label for="personas">1.7. ¿Cuántas personas habitan o utilizan normalmente el inmueble? (Número de personas)</label><br>
-        <input type="number" id="personas" name="1.7. ¿Cuántas personas habitan o utilizan normalmente el inmueble?" min="1">
-      </p>
-    </fieldset>
-
-    <!-- PUNTO 2 -->
-    <fieldset class="wizard-step" data-step="1" hidden>
-      <legend>2. OBJETIVO DE INSTALAR ENERGÍA SOLAR</legend>
-      <p>Esta es una de las partes más importantes de la asesoría.</p>
-
-      <p>
-        <span>2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares? (Puede marcar varias)</span><br>
-        <label><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?" value="Reducir el valor de la factura de energía"> Reducir el valor de la factura de energía</label><br>
-        <label><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?" value="Tener electricidad cuando se vaya el servicio de energía convencional"> Tener electricidad cuando se vaya el servicio de energía convencional</label><br>
-        <label><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?" value="Tener independencia de la red eléctrica"> Tener independencia de la red eléctrica</label><br>
-        <label><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?" value="Alimentar equipos específicos que consumen mucha energía"> Alimentar equipos específicos que consumen mucha energía</label><br>
-        <label><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?" value="Contar con energía en un terreno o espacio donde no llega la red eléctrica"> Contar con energía en un terreno o espacio donde no llega la red eléctrica</label><br>
-        <label><input type="checkbox" name="2.1. ¿Cuál es el principal motivo por el que desea instalar paneles solares?" value="Una combinación de las anteriores"> Una combinación de las anteriores</label>
-      </p>
-
-      <p>
-        <span>2.2. ¿Desea que el sistema solar funcione únicamente durante el día o también durante la noche?</span><br>
-        <label><input type="checkbox" name="2.2. ¿Desea que el sistema solar funcione únicamente durante el día o también durante la noche?" value="Solo durante el día"> Solo durante el día</label><br>
-        <label><input type="checkbox" name="2.2. ¿Desea que el sistema solar funcione únicamente durante el día o también durante la noche?" value="Día y noche (con baterías)"> Día y noche (con baterías)</label>
-      </p>
-
-      <p>
-        <span>2.3. ¿Necesita que los equipos sigan funcionando automáticamente cuando se interrumpa el servicio eléctrico?</span><br>
-        <label><input type="checkbox" name="2.3. ¿Necesita que los equipos sigan funcionando automáticamente cuando se interrumpa el servicio eléctrico?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="2.3. ¿Necesita que los equipos sigan funcionando automáticamente cuando se interrumpa el servicio eléctrico?" value="No"> No</label>
-      </p>
-
-      <p>
-        <span>2.4. Cuando se vaya la energía de la red, ¿desea mantener funcionando toda la vivienda o solamente algunos equipos esenciales?</span><br>
-        <label><input type="checkbox" name="2.4. Cuando se vaya la energía de la red, ¿desea mantener funcionando toda la vivienda o solamente algunos equipos esenciales?" value="Toda la vivienda"> Toda la vivienda</label><br>
-        <label><input type="checkbox" name="2.4. Cuando se vaya la energía de la red, ¿desea mantener funcionando toda la vivienda o solamente algunos equipos esenciales?" value="Solo equipos esenciales"> Solo equipos esenciales</label><br>
-        <label for="equipos-esenciales-2-4">Especifique si es solo algunos:</label><br>
-        <input type="text" id="equipos-esenciales-2-4" name="2.4. Especifique si es solo algunos">
-      </p>
-
-      <p>
-        <span>2.5. ¿Qué tanta importancia tiene para usted tener autonomía energética?</span><br>
-        <label><input type="checkbox" name="2.5. ¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Muy alta (prioridad principal)"> Muy alta (prioridad principal)</label><br>
-        <label><input type="checkbox" name="2.5. ¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Alta"> Alta</label><br>
-        <label><input type="checkbox" name="2.5. ¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Media"> Media</label><br>
-        <label><input type="checkbox" name="2.5. ¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Baja (principalmente ahorro)"> Baja (principalmente ahorro)</label>
-      </p>
-
-      <p>
-        <span>2.6. ¿Está buscando reducir al máximo su factura o realizar una inversión inicial moderada con un ahorro progresivo?</span><br>
-        <label><input type="checkbox" name="2.6. ¿Está buscando reducir al máximo su factura o realizar una inversión inicial moderada con un ahorro progresivo?" value="Reducir al máximo la factura (inversión mayor)"> Reducir al máximo la factura (inversión mayor)</label><br>
-        <label><input type="checkbox" name="2.6. ¿Está buscando reducir al máximo su factura o realizar una inversión inicial moderada con un ahorro progresivo?" value="Inversión inicial moderada con ahorro progresivo"> Inversión inicial moderada con ahorro progresivo</label><br>
-        <label><input type="checkbox" name="2.6. ¿Está buscando reducir al máximo su factura o realizar una inversión inicial moderada con un ahorro progresivo?" value="Aún no lo tengo claro"> Aún no lo tengo claro</label>
-      </p>
-    </fieldset>
-
-    <!-- PUNTO 3 -->
-    <fieldset class="wizard-step" data-step="2" hidden>
-      <legend>3. TIPO DE SISTEMA SOLAR QUE DESEA INSTALAR</legend>
-
-      <p><b>Sistema conectado a la red (On-Grid)</b></p>
-      <p>
-        <span>3.1. ¿Su prioridad es reducir el consumo de energía facturado por la empresa prestadora del servicio?</span><br>
-        <label><input type="checkbox" name="3.1. ¿Su prioridad es reducir el consumo de energía facturado por la empresa prestadora del servicio?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="3.1. ¿Su prioridad es reducir el consumo de energía facturado por la empresa prestadora del servicio?" value="No"> No</label>
-      </p>
-      <p>
-        <span>3.2. ¿Está de acuerdo con que el sistema deje de suministrar energía durante un apagón, si no cuenta con respaldo adicional?</span><br>
-        <label><input type="checkbox" name="3.2. ¿Está de acuerdo con que el sistema deje de suministrar energía durante un apagón, si no cuenta con respaldo adicional?" value="Sí, lo acepto"> Sí, lo acepto</label><br>
-        <label><input type="checkbox" name="3.2. ¿Está de acuerdo con que el sistema deje de suministrar energía durante un apagón, si no cuenta con respaldo adicional?" value="No, necesito respaldo"> No, necesito respaldo</label>
-      </p>
-
-      <p><b>Sistema aislado (Off-Grid)</b></p>
-      <p>
-        <span>3.3. ¿Necesita que la propiedad funcione sin conexión a la red eléctrica?</span><br>
-        <label><input type="checkbox" name="3.3. ¿Necesita que la propiedad funcione sin conexión a la red eléctrica?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="3.3. ¿Necesita que la propiedad funcione sin conexión a la red eléctrica?" value="No"> No</label>
-      </p>
-      <p>
-        <span>3.4. ¿Desea almacenar energía en baterías para utilizarla durante la noche y en días de baja generación solar?</span><br>
-        <label><input type="checkbox" name="3.4. ¿Desea almacenar energía en baterías para utilizarla durante la noche y en días de baja generación solar?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="3.4. ¿Desea almacenar energía en baterías para utilizarla durante la noche y en días de baja generación solar?" value="No"> No</label>
-      </p>
-
-      <p><b>Sistema híbrido</b></p>
-      <p>
-        <span>3.5. ¿Desea ahorrar en la factura y, al mismo tiempo, tener baterías para contar con electricidad cuando falle la red?</span><br>
-        <label><input type="checkbox" name="3.5. ¿Desea ahorrar en la factura y, al mismo tiempo, tener baterías para contar con electricidad cuando falle la red?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="3.5. ¿Desea ahorrar en la factura y, al mismo tiempo, tener baterías para contar con electricidad cuando falle la red?" value="No"> No</label>
-      </p>
-      <p>
-        <span>3.6. ¿Le interesa tener respaldo automático para determinados circuitos de la vivienda?</span><br>
-        <label><input type="checkbox" name="3.6. ¿Le interesa tener respaldo automático para determinados circuitos de la vivienda?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="3.6. ¿Le interesa tener respaldo automático para determinados circuitos de la vivienda?" value="No"> No</label>
-      </p>
-
-      <p><b>Otras preguntas importantes</b></p>
-      <p>
-        <span>3.7. ¿Actualmente tiene servicio de energía eléctrica?</span><br>
-        <label><input type="checkbox" name="3.7. ¿Actualmente tiene servicio de energía eléctrica?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="3.7. ¿Actualmente tiene servicio de energía eléctrica?" value="No"> No</label>
-      </p>
-
-      <p>
-        <label for="empresa-energia">3.8. ¿Qué empresa le suministra la energía?</label><br>
-        <input type="text" id="empresa-energia" name="3.8. ¿Qué empresa le suministra la energía?">
-      </p>
-
-      <p>
-        <span>3.9. ¿Tiene contador o medidor bidireccional?</span><br>
-        <label><input type="checkbox" name="3.9. ¿Tiene contador o medidor bidireccional?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="3.9. ¿Tiene contador o medidor bidireccional?" value="No"> No</label><br>
-        <label><input type="checkbox" name="3.9. ¿Tiene contador o medidor bidireccional?" value="No lo sé"> No lo sé</label>
-      </p>
-
-      <p>
-        <span>3.10. ¿Su instalación eléctrica es monofásica, bifásica o trifásica?</span><br>
-        <label><input type="checkbox" name="3.10. ¿Su instalación eléctrica es monofásica, bifásica o trifásica?" value="Monofásica"> Monofásica</label><br>
-        <label><input type="checkbox" name="3.10. ¿Su instalación eléctrica es monofásica, bifásica o trifásica?" value="Bifásica"> Bifásica</label><br>
-        <label><input type="checkbox" name="3.10. ¿Su instalación eléctrica es monofásica, bifásica o trifásica?" value="Trifásica"> Trifásica</label><br>
-        <label><input type="checkbox" name="3.10. ¿Su instalación eléctrica es monofásica, bifásica o trifásica?" value="No lo sé (se puede verificar)"> No lo sé (se puede verificar)</label>
-      </p>
-
-      <p>
-        <span>3.11. ¿Desea que los excedentes de energía solar puedan entregarse a la red eléctrica, si la configuración y las condiciones de conexión lo permiten?</span><br>
-        <label><input type="checkbox" name="3.11. ¿Desea que los excedentes de energía solar puedan entregarse a la red eléctrica, si la configuración y las condiciones de conexión lo permiten?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="3.11. ¿Desea que los excedentes de energía solar puedan entregarse a la red eléctrica, si la configuración y las condiciones de conexión lo permiten?" value="No"> No</label><br>
-        <label><input type="checkbox" name="3.11. ¿Desea que los excedentes de energía solar puedan entregarse a la red eléctrica, si la configuración y las condiciones de conexión lo permiten?" value="Me interesa pero no estoy seguro"> Me interesa pero no estoy seguro</label>
-      </p>
-    </fieldset>
-
-    <!-- PUNTO 4 -->
-    <fieldset class="wizard-step" data-step="3" hidden>
-      <legend>4. INFORMACIÓN SOBRE EL CONSUMO DE ENERGÍA</legend>
-      <p>Recomendación: Si es posible, comparta las últimas 6 o 12 facturas. El valor en pesos ayuda a conocer el gasto, pero el consumo en kWh es fundamental para dimensionar el sistema.</p>
-
-      <p>
-        <label for="pago-mes">4.1. ¿Cuánto paga aproximadamente de energía al mes? ($)</label><br>
-        <input type="number" id="pago-mes" name="4.1. ¿Cuánto paga aproximadamente de energía al mes? ($)">
-      </p>
-
-      <p>
-        <label for="historial-facturas">4.2. ¿Cuánto ha sido el valor de sus últimas facturas? (indique rango o valores aproximados)</label><br>
-        <input type="text" id="historial-facturas" name="4.2. ¿Cuánto ha sido el valor de sus últimas facturas?">
-      </p>
-
-      <p>
-        <label for="kwh-mes">4.3. ¿Cuántos kWh consume mensualmente? (aparecen en la factura) (kWh / mes)</label><br>
-        <input type="number" id="kwh-mes" name="4.3. ¿Cuántos kWh consume mensualmente? (kWh / mes)">
-      </p>
-
-      <p>
-        <span>4.4. ¿Puede compartir una fotografía de su última factura de energía?</span><br>
-        <label><input type="checkbox" name="4.4. ¿Puede compartir una fotografía de su última factura de energía?" value="Sí, la enviaré por WhatsApp / correo"> Sí, la enviaré por WhatsApp / correo</label><br>
-        <label><input type="checkbox" name="4.4. ¿Puede compartir una fotografía de su última factura de energía?" value="No por el momento"> No por el momento</label><br>
-        <label for="factura-archivo">Adjuntar factura (opcional):</label><br>
-        <input type="file" id="factura-archivo" name="4.4. Adjuntar factura" accept="image/*,.pdf">
-      </p>
-
-      <p>
-        <span>4.5. ¿El consumo es constante durante todo el año o aumenta en determinadas temporadas?</span><br>
-        <label><input type="checkbox" name="4.5. ¿El consumo es constante durante todo el año o aumenta en determinadas temporadas?" value="Constante todo el año"> Constante todo el año</label><br>
-        <label><input type="checkbox" name="4.5. ¿El consumo es constante durante todo el año o aumenta en determinadas temporadas?" value="Aumenta en temporada de calor (aires)"> Aumenta en temporada de calor (aires)</label><br>
-        <label><input type="checkbox" name="4.5. ¿El consumo es constante durante todo el año o aumenta en determinadas temporadas?" value="Aumenta en otras temporadas"> Aumenta en otras temporadas:</label>
-        <input type="text" name="4.5. Aumenta en otras temporadas (detalle)" placeholder="Especifique">
-      </p>
-
-      <p>
-        <span>4.6. ¿Durante qué horario consume más energía?</span><br>
-        <label><input type="checkbox" name="4.6. ¿Durante qué horario consume más energía?" value="Mañana"> Mañana</label><br>
-        <label><input type="checkbox" name="4.6. ¿Durante qué horario consume más energía?" value="Tarde"> Tarde</label><br>
-        <label><input type="checkbox" name="4.6. ¿Durante qué horario consume más energía?" value="Noche"> Noche</label><br>
-        <label><input type="checkbox" name="4.6. ¿Durante qué horario consume más energía?" value="Todo el día de forma similar"> Todo el día de forma similar</label>
-      </p>
-
-      <p>
-        <span>4.7. ¿Tiene pensado adquirir nuevos equipos eléctricos próximamente?</span><br>
-        <label><input type="checkbox" name="4.7. ¿Tiene pensado adquirir nuevos equipos eléctricos próximamente?" value="No"> No</label><br>
-        <label><input type="checkbox" name="4.7. ¿Tiene pensado adquirir nuevos equipos eléctricos próximamente?" value="Sí"> Sí:</label>
-        <input type="text" name="4.7. Nuevos equipos próximamente (detalle)" placeholder="Especifique">
-      </p>
-    </fieldset>
-
-    <!-- PUNTO 5 -->
-    <fieldset class="wizard-step" data-step="4" hidden>
-      <legend>5. EQUIPOS ELÉCTRICOS QUE DESEA ALIMENTAR</legend>
-      <p>Esta sección es fundamental para determinar la capacidad del inversor, la cantidad de paneles y, especialmente, el almacenamiento en baterías.</p>
-
-      <p>
-        <label for="equipos-desea-alimentar">5.1. ¿Qué equipos eléctricos desea alimentar con energía solar?</label><br>
-        <textarea id="equipos-desea-alimentar" name="5.1. ¿Qué equipos eléctricos desea alimentar con energía solar?" rows="3"></textarea>
-      </p>
-
-      <p>
-        <span>5.2. ¿Desea alimentar todos los equipos de la vivienda o solamente algunos?</span><br>
-        <label><input type="checkbox" name="5.2. ¿Desea alimentar todos los equipos de la vivienda o solamente algunos?" value="Todos los equipos"> Todos los equipos</label><br>
-        <label><input type="checkbox" name="5.2. ¿Desea alimentar todos los equipos de la vivienda o solamente algunos?" value="Solo algunos (especificar abajo)"> Solo algunos (especificar abajo)</label>
-      </p>
-
-      <p><span>5.3. ¿Cuántas unidades tiene de cada equipo? / ¿Cuántas horas al día permanece encendido cada equipo? / ¿Funcionan de día, noche o ambos? Complete la tabla siguiente con la mayor precisión posible:</span></p>
-
-      <table border="1" cellpadding="6" cellspacing="0" width="100%">
-        <thead>
-          <tr>
-            <th>Equipo eléctrico</th>
-            <th>Cantidad</th>
-            <th>Potencia (W)</th>
-            <th>Horas/día</th>
-            <th>Día / Noche</th>
-            <th>¿Esencial?</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Nevera</td>
-            <td><input type="number" name="5.3. Nevera - Cantidad"></td>
-            <td><input type="number" name="5.3. Nevera - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Nevera - Horas/día"></td>
-            <td><input type="text" name="5.3. Nevera - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Nevera - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td>Aire acondicionado</td>
-            <td><input type="number" name="5.3. Aire acondicionado - Cantidad"></td>
-            <td><input type="number" name="5.3. Aire acondicionado - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Aire acondicionado - Horas/día"></td>
-            <td><input type="text" name="5.3. Aire acondicionado - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Aire acondicionado - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td>Televisor</td>
-            <td><input type="number" name="5.3. Televisor - Cantidad"></td>
-            <td><input type="number" name="5.3. Televisor - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Televisor - Horas/día"></td>
-            <td><input type="text" name="5.3. Televisor - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Televisor - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td>Ventiladores</td>
-            <td><input type="number" name="5.3. Ventiladores - Cantidad"></td>
-            <td><input type="number" name="5.3. Ventiladores - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Ventiladores - Horas/día"></td>
-            <td><input type="text" name="5.3. Ventiladores - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Ventiladores - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td>Iluminación LED</td>
-            <td><input type="number" name="5.3. Iluminación LED - Cantidad"></td>
-            <td><input type="number" name="5.3. Iluminación LED - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Iluminación LED - Horas/día"></td>
-            <td><input type="text" name="5.3. Iluminación LED - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Iluminación LED - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td>Lavadora</td>
-            <td><input type="number" name="5.3. Lavadora - Cantidad"></td>
-            <td><input type="number" name="5.3. Lavadora - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Lavadora - Horas/día"></td>
-            <td><input type="text" name="5.3. Lavadora - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Lavadora - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td>Computadores</td>
-            <td><input type="number" name="5.3. Computadores - Cantidad"></td>
-            <td><input type="number" name="5.3. Computadores - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Computadores - Horas/día"></td>
-            <td><input type="text" name="5.3. Computadores - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Computadores - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td>Microondas</td>
-            <td><input type="number" name="5.3. Microondas - Cantidad"></td>
-            <td><input type="number" name="5.3. Microondas - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Microondas - Horas/día"></td>
-            <td><input type="text" name="5.3. Microondas - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Microondas - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td>Bomba de agua</td>
-            <td><input type="number" name="5.3. Bomba de agua - Cantidad"></td>
-            <td><input type="number" name="5.3. Bomba de agua - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Bomba de agua - Horas/día"></td>
-            <td><input type="text" name="5.3. Bomba de agua - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Bomba de agua - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td>Router / Internet</td>
-            <td><input type="number" name="5.3. Router / Internet - Cantidad"></td>
-            <td><input type="number" name="5.3. Router / Internet - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Router / Internet - Horas/día"></td>
-            <td><input type="text" name="5.3. Router / Internet - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Router / Internet - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td>Equipo de sonido</td>
-            <td><input type="number" name="5.3. Equipo de sonido - Cantidad"></td>
-            <td><input type="number" name="5.3. Equipo de sonido - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Equipo de sonido - Horas/día"></td>
-            <td><input type="text" name="5.3. Equipo de sonido - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Equipo de sonido - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td>Plancha</td>
-            <td><input type="number" name="5.3. Plancha - Cantidad"></td>
-            <td><input type="number" name="5.3. Plancha - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Plancha - Horas/día"></td>
-            <td><input type="text" name="5.3. Plancha - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Plancha - ¿Esencial?" value="Sí"></td>
-          </tr>
-          <tr>
-            <td><input type="text" name="5.3. Otros - Equipo" placeholder="Otros"></td>
-            <td><input type="number" name="5.3. Otros - Cantidad"></td>
-            <td><input type="number" name="5.3. Otros - Potencia (W)"></td>
-            <td><input type="number" name="5.3. Otros - Horas/día"></td>
-            <td><input type="text" name="5.3. Otros - Día / Noche"></td>
-            <td align="center"><input type="checkbox" name="5.3. Otros - ¿Esencial?" value="Sí"></td>
-          </tr>
-        </tbody>
-      </table>
-
-      <p><b>Preguntas adicionales sobre los equipos</b></p>
-
-      <p>
-        <label for="btu-ac">5.4. ¿De cuántos BTU es el aire acondicionado? (si aplica)</label><br>
-        <input type="text" id="btu-ac" name="5.4. ¿De cuántos BTU es el aire acondicionado? (si aplica)">
-      </p>
-
-      <p>
-        <span>5.5. ¿La nevera es convencional o inverter?</span><br>
-        <label><input type="checkbox" name="5.5. ¿La nevera es convencional o inverter?" value="Convencional"> Convencional</label><br>
-        <label><input type="checkbox" name="5.5. ¿La nevera es convencional o inverter?" value="Inverter"> Inverter</label><br>
-        <label><input type="checkbox" name="5.5. ¿La nevera es convencional o inverter?" value="No lo sé"> No lo sé</label>
-      </p>
-
-      <p>
-        <label for="hp-bomba">5.6. ¿De cuántos HP es la bomba de agua? (si aplica)</label><br>
-        <input type="text" id="hp-bomba" name="5.6. ¿De cuántos HP es la bomba de agua? (si aplica)">
-      </p>
-
-      <p>
-        <span>5.7. ¿Los equipos funcionan simultáneamente?</span><br>
-        <label><input type="checkbox" name="5.7. ¿Los equipos funcionan simultáneamente?" value="Sí, la mayoría al mismo tiempo"> Sí, la mayoría al mismo tiempo</label><br>
-        <label><input type="checkbox" name="5.7. ¿Los equipos funcionan simultáneamente?" value="No, se usan en diferentes momentos"> No, se usan en diferentes momentos</label><br>
-        <label><input type="checkbox" name="5.7. ¿Los equipos funcionan simultáneamente?" value="Depende"> Depende</label>
-      </p>
-
-      <p>
-        <span>5.8. ¿Tiene las placas de características o referencias de los equipos? / ¿Puede enviar fotos de las etiquetas?</span><br>
-        <label><input type="checkbox" name="5.8. ¿Tiene las placas de características o referencias de los equipos? / ¿Puede enviar fotos de las etiquetas?" value="Sí, puedo enviar fotos de las etiquetas"> Sí, puedo enviar fotos de las etiquetas</label><br>
-        <label><input type="checkbox" name="5.8. ¿Tiene las placas de características o referencias de los equipos? / ¿Puede enviar fotos de las etiquetas?" value="No"> No</label>
-      </p>
-
-      <p>
-        <label for="equipos-indispensables">5.9. ¿Qué equipos considera indispensables cuando se vaya la energía eléctrica?</label><br>
-        <textarea id="equipos-indispensables" name="5.9. ¿Qué equipos considera indispensables cuando se vaya la energía eléctrica?" rows="2"></textarea>
-      </p>
-    </fieldset>
-
-    <!-- PUNTO 6 -->
-    <fieldset class="wizard-step" data-step="5" hidden>
-      <legend>6. AUTONOMÍA Y RESPALDO DE BATERÍAS</legend>
-      <p>Estas preguntas permiten establecer cuánta energía debe almacenar el sistema.</p>
-
-      <p>
-        <span>6.1. Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?</span><br>
-        <label><input type="checkbox" name="6.1. Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?" value="2 a 4 horas"> 2 a 4 horas</label><br>
-        <label><input type="checkbox" name="6.1. Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?" value="4 a 8 horas"> 4 a 8 horas</label><br>
-        <label><input type="checkbox" name="6.1. Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?" value="8 a 12 horas"> 8 a 12 horas</label><br>
-        <label><input type="checkbox" name="6.1. Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?" value="12 a 24 horas"> 12 a 24 horas</label><br>
-        <label><input type="checkbox" name="6.1. Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?" value="Más de 24 horas"> Más de 24 horas</label>
-      </p>
-
-      <p>
-        <span>6.2. ¿Necesita respaldo durante toda la noche?</span><br>
-        <label><input type="checkbox" name="6.2. ¿Necesita respaldo durante toda la noche?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="6.2. ¿Necesita respaldo durante toda la noche?" value="No"> No</label>
-      </p>
-
-      <p>
-        <span>6.3. ¿Desea mantener funcionando los aires acondicionados durante un apagón?</span><br>
-        <label><input type="checkbox" name="6.3. ¿Desea mantener funcionando los aires acondicionados durante un apagón?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="6.3. ¿Desea mantener funcionando los aires acondicionados durante un apagón?" value="No"> No</label><br>
-        <label><input type="checkbox" name="6.3. ¿Desea mantener funcionando los aires acondicionados durante un apagón?" value="Solo uno / algunos"> Solo uno / algunos</label>
-      </p>
-
-      <p>
-        <span>6.4. ¿Desea alimentar nevera, iluminación, televisores, internet y otros equipos esenciales?</span><br>
-        <label><input type="checkbox" name="6.4. ¿Desea alimentar nevera, iluminación, televisores, internet y otros equipos esenciales?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="6.4. ¿Desea alimentar nevera, iluminación, televisores, internet y otros equipos esenciales?" value="No"> No</label>
-      </p>
-
-      <p>
-        <span>6.5. ¿Estaría dispuesto a limitar el uso de ciertos equipos para prolongar la autonomía de las baterías?</span><br>
-        <label><input type="checkbox" name="6.5. ¿Estaría dispuesto a limitar el uso de ciertos equipos para prolongar la autonomía de las baterías?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="6.5. ¿Estaría dispuesto a limitar el uso de ciertos equipos para prolongar la autonomía de las baterías?" value="No"> No</label>
-      </p>
-
-      <p>
-        <span>6.6. ¿Desea que las baterías se recarguen con los paneles solares durante el día y, si el equipo lo permite, con la red eléctrica cuando sea necesario?</span><br>
-        <label><input type="checkbox" name="6.6. ¿Desea que las baterías se recarguen con los paneles solares durante el día y, si el equipo lo permite, con la red eléctrica cuando sea necesario?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="6.6. ¿Desea que las baterías se recarguen con los paneles solares durante el día y, si el equipo lo permite, con la red eléctrica cuando sea necesario?" value="Solo con paneles solares"> Solo con paneles solares</label><br>
-        <label><input type="checkbox" name="6.6. ¿Desea que las baterías se recarguen con los paneles solares durante el día y, si el equipo lo permite, con la red eléctrica cuando sea necesario?" value="No estoy seguro"> No estoy seguro</label>
-      </p>
-    </fieldset>
-
-    <!-- PUNTO 7 -->
-    <fieldset class="wizard-step" data-step="6" hidden>
-      <legend>7. CARACTERÍSTICAS DEL LUGAR DE INSTALACIÓN</legend>
-
-      <p>
-        <span>7.1. ¿Dónde desea instalar los paneles solares?</span><br>
-        <label><input type="checkbox" name="7.1. ¿Dónde desea instalar los paneles solares?" value="Techo de la casa"> Techo de la casa</label><br>
-        <label><input type="checkbox" name="7.1. ¿Dónde desea instalar los paneles solares?" value="Terraza"> Terraza</label><br>
-        <label><input type="checkbox" name="7.1. ¿Dónde desea instalar los paneles solares?" value="Cubierta metálica"> Cubierta metálica</label><br>
-        <label><input type="checkbox" name="7.1. ¿Dónde desea instalar los paneles solares?" value="Placa de concreto"> Placa de concreto</label><br>
-        <label><input type="checkbox" name="7.1. ¿Dónde desea instalar los paneles solares?" value="Patio"> Patio</label><br>
-        <label><input type="checkbox" name="7.1. ¿Dónde desea instalar los paneles solares?" value="Terreno abierto"> Terreno abierto</label><br>
-        <label><input type="checkbox" name="7.1. ¿Dónde desea instalar los paneles solares?" value="Estructura independiente"> Estructura independiente</label>
-      </p>
-
-      <p>
-        <label for="dimensiones-espacio">7.2. ¿Qué dimensiones aproximadas tiene el espacio disponible? (Largo x Ancho aprox.)</label><br>
-        <input type="text" id="dimensiones-espacio" name="7.2. ¿Qué dimensiones aproximadas tiene el espacio disponible? (Largo x Ancho aprox.)">
-      </p>
-
-      <p>
-        <span>7.3. ¿El techo / espacio recibe sol durante todo el día?</span><br>
-        <label><input type="checkbox" name="7.3. ¿El techo / espacio recibe sol durante todo el día?" value="Sí, todo el día"> Sí, todo el día</label><br>
-        <label><input type="checkbox" name="7.3. ¿El techo / espacio recibe sol durante todo el día?" value="Mayor parte del día"> Mayor parte del día</label><br>
-        <label><input type="checkbox" name="7.3. ¿El techo / espacio recibe sol durante todo el día?" value="Solo algunas horas"> Solo algunas horas</label><br>
-        <label><input type="checkbox" name="7.3. ¿El techo / espacio recibe sol durante todo el día?" value="No lo sé con certeza"> No lo sé con certeza</label>
-      </p>
-
-      <p>
-        <span>7.4. ¿Existen árboles, edificios o estructuras que generen sombras?</span><br>
-        <label><input type="checkbox" name="7.4. ¿Existen árboles, edificios o estructuras que generen sombras?" value="No"> No</label><br>
-        <label><input type="checkbox" name="7.4. ¿Existen árboles, edificios o estructuras que generen sombras?" value="Sí"> Sí:</label>
-        <input type="text" name="7.4. Sombras (detalle)" placeholder="Especifique">
-      </p>
-
-      <p>
-        <label for="material-techo">7.5. ¿El techo es de teja, concreto, zinc, termoacústico u otro material?</label><br>
-        <input type="text" id="material-techo" name="7.5. ¿El techo es de teja, concreto, zinc, termoacústico u otro material?">
-      </p>
-
-      <p>
-        <span>7.6. ¿La estructura está en buenas condiciones para soportar los paneles?</span><br>
-        <label><input type="checkbox" name="7.6. ¿La estructura está en buenas condiciones para soportar los paneles?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="7.6. ¿La estructura está en buenas condiciones para soportar los paneles?" value="No estoy seguro"> No estoy seguro</label><br>
-        <label><input type="checkbox" name="7.6. ¿La estructura está en buenas condiciones para soportar los paneles?" value="Requiere revisión"> Requiere revisión</label>
-      </p>
-
-      <p>
-        <span>7.7. ¿El lugar tiene acceso para transportar e instalar los equipos?</span><br>
-        <label><input type="checkbox" name="7.7. ¿El lugar tiene acceso para transportar e instalar los equipos?" value="Sí, acceso fácil"> Sí, acceso fácil</label><br>
-        <label><input type="checkbox" name="7.7. ¿El lugar tiene acceso para transportar e instalar los equipos?" value="Acceso limitado / dificultoso"> Acceso limitado / dificultoso</label>
-      </p>
-
-      <p>
-        <span>7.8. ¿Tiene fotografías del techo o espacio donde desea realizar la instalación?</span><br>
-        <label><input type="checkbox" name="7.8. ¿Tiene fotografías del techo o espacio donde desea realizar la instalación?" value="Sí, las enviaré"> Sí, las enviaré</label><br>
-        <label><input type="checkbox" name="7.8. ¿Tiene fotografías del techo o espacio donde desea realizar la instalación?" value="No por el momento"> No por el momento</label><br>
-        <label for="fotos-techo-archivos">Subir fotografías (opcional):</label><br>
-        <input type="file" id="fotos-techo-archivos" name="7.8. Fotografías del techo" accept="image/*" multiple>
-      </p>
-
-      <p>
-        <span>7.9. ¿Está dispuesto a instalar una estructura metálica independiente si no cuenta con cubierta disponible?</span><br>
-        <label><input type="checkbox" name="7.9. ¿Está dispuesto a instalar una estructura metálica independiente si no cuenta con cubierta disponible?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="7.9. ¿Está dispuesto a instalar una estructura metálica independiente si no cuenta con cubierta disponible?" value="No"> No</label><br>
-        <label><input type="checkbox" name="7.9. ¿Está dispuesto a instalar una estructura metálica independiente si no cuenta con cubierta disponible?" value="Depende del costo"> Depende del costo</label>
-      </p>
-    </fieldset>
-
-    <!-- PUNTO 8 -->
-    <fieldset class="wizard-step" data-step="7" hidden>
-      <legend>8. PRESUPUESTO E INVERSIÓN</legend>
-      <p>Es importante conocer la capacidad económica del cliente para ofrecerle una solución acorde con sus necesidades.</p>
-
-      <p>
-        <label for="presupuesto-total">8.1. ¿Qué presupuesto tiene destinado para la instalación del sistema solar? ($)</label><br>
-        <input type="number" id="presupuesto-total" name="8.1. ¿Qué presupuesto tiene destinado para la instalación del sistema solar? ($)">
-      </p>
-
-      <p>
-        <label for="inversion-inicial">8.2. ¿Cuánto estaría dispuesto a invertir inicialmente? ($)</label><br>
-        <input type="number" id="inversion-inicial" name="8.2. ¿Cuánto estaría dispuesto a invertir inicialmente? ($)">
-      </p>
-
-      <p>
-        <span>8.3. ¿Tiene pensado realizar el pago de contado o necesita financiación?</span><br>
-        <label><input type="checkbox" name="8.3. ¿Tiene pensado realizar el pago de contado o necesita financiación?" value="Contado"> Contado</label><br>
-        <label><input type="checkbox" name="8.3. ¿Tiene pensado realizar el pago de contado o necesita financiación?" value="Financiación"> Financiación</label><br>
-        <label><input type="checkbox" name="8.3. ¿Tiene pensado realizar el pago de contado o necesita financiación?" value="Parte contado y parte financiación"> Parte contado y parte financiación</label>
-      </p>
-
-      <p>
-        <span>8.4. ¿Estaría dispuesto a realizar la instalación por etapas?</span><br>
-        <label><input type="checkbox" name="8.4. ¿Estaría dispuesto a realizar la instalación por etapas?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="8.4. ¿Estaría dispuesto a realizar la instalación por etapas?" value="No"> No</label>
-      </p>
-
-      <p>
-        <span>8.5. ¿Prefiere una solución económica inicial o una instalación de mayor capacidad que permita futuras ampliaciones?</span><br>
-        <label><input type="checkbox" name="8.5. ¿Prefiere una solución económica inicial o una instalación de mayor capacidad que permita futuras ampliaciones?" value="Solución económica inicial"> Solución económica inicial</label><br>
-        <label><input type="checkbox" name="8.5. ¿Prefiere una solución económica inicial o una instalación de mayor capacidad que permita futuras ampliaciones?" value="Mayor capacidad con posibilidad de ampliación"> Mayor capacidad con posibilidad de ampliación</label><br>
-        <label><input type="checkbox" name="8.5. ¿Prefiere una solución económica inicial o una instalación de mayor capacidad que permita futuras ampliaciones?" value="Me interesa conocer ambas opciones"> Me interesa conocer ambas opciones</label>
-      </p>
-
-      <p>
-        <span>8.6. ¿Tiene alguna cotización anterior con la cual podamos comparar nuestra propuesta?</span><br>
-        <label><input type="checkbox" name="8.6. ¿Tiene alguna cotización anterior con la cual podamos comparar nuestra propuesta?" value="No"> No</label><br>
-        <label><input type="checkbox" name="8.6. ¿Tiene alguna cotización anterior con la cual podamos comparar nuestra propuesta?" value="Sí (la puedo compartir)"> Sí (la puedo compartir)</label>
-      </p>
-    </fieldset>
-
-    <!-- PUNTO 9 -->
-    <fieldset class="wizard-step" data-step="8" hidden>
-      <legend>9. EXPECTATIVAS Y TIEMPOS DE INSTALACIÓN</legend>
-
-      <p>
-        <label for="fecha-deseada">9.1. ¿Para qué fecha le gustaría tener instalado el sistema?</label><br>
-        <input type="text" id="fecha-deseada" name="9.1. ¿Para qué fecha le gustaría tener instalado el sistema?">
-      </p>
-
-      <p>
-        <span>9.2. ¿Tiene alguna urgencia o fecha límite?</span><br>
-        <label><input type="checkbox" name="9.2. ¿Tiene alguna urgencia o fecha límite?" value="No"> No</label><br>
-        <label><input type="checkbox" name="9.2. ¿Tiene alguna urgencia o fecha límite?" value="Sí"> Sí:</label>
-        <input type="text" name="9.2. Urgencia o fecha límite (detalle)" placeholder="Especifique">
-      </p>
-
-      <p>
-        <span>9.3. ¿Desea que la instalación incluya paneles, inversor, baterías, protecciones, cableado y estructura?</span><br>
-        <label><input type="checkbox" name="9.3. ¿Desea que la instalación incluya paneles, inversor, baterías, protecciones, cableado y estructura?" value="Sí, instalación completa"> Sí, instalación completa</label><br>
-        <label><input type="checkbox" name="9.3. ¿Desea que la instalación incluya paneles, inversor, baterías, protecciones, cableado y estructura?" value="Solo algunos componentes (especificar)"> Solo algunos componentes (especificar)</label>
-      </p>
-
-      <p>
-        <span>9.4. ¿Desea que se realice la instalación completa con puesta en marcha y pruebas?</span><br>
-        <label><input type="checkbox" name="9.4. ¿Desea que se realice la instalación completa con puesta en marcha y pruebas?" value="Sí"> Sí</label><br>
-        <label><input type="checkbox" name="9.4. ¿Desea que se realice la instalación completa con puesta en marcha y pruebas?" value="No es necesario"> No es necesario</label>
-      </p>
-
-      <p>
-        <label for="marcas-preferencia">9.5. ¿Tiene alguna marca de paneles, inversores o baterías de preferencia?</label><br>
-        <input type="text" id="marcas-preferencia" name="9.5. ¿Tiene alguna marca de paneles, inversores o baterías de preferencia?">
-      </p>
-
-      <p>
-        <span>9.6. ¿Le interesa contar con monitoreo de generación y consumo desde el celular?</span><br>
-        <label><input type="checkbox" name="9.6. ¿Le interesa contar con monitoreo de generación y consumo desde el celular?" value="Sí, es importante"> Sí, es importante</label><br>
-        <label><input type="checkbox" name="9.6. ¿Le interesa contar con monitoreo de generación y consumo desde el celular?" value="Me interesa"> Me interesa</label><br>
-        <label><input type="checkbox" name="9.6. ¿Le interesa contar con monitoreo de generación y consumo desde el celular?" value="No es prioritario"> No es prioritario</label>
-      </p>
-    </fieldset>
-
-    <!-- PUNTO 10: INFORMACIÓN ADICIONAL -->
-    <fieldset class="wizard-step" data-step="9" hidden>
-      <legend>INFORMACIÓN ADICIONAL / OBSERVACIONES DEL CLIENTE</legend>
-
-      <p>
-        <label for="observaciones-adicionales">Observaciones o comentarios adicionales:</label><br>
-        <textarea id="observaciones-adicionales" name="INFORMACIÓN ADICIONAL / OBSERVACIONES DEL CLIENTE" rows="4"></textarea>
-      </p>
-
-      <p>
-        <b>¡Gracias por completar este formulario!</b><br>
-        Con esta información podremos prepararle una propuesta técnica y económica preliminar.<br>
-        Si tiene fotos de la factura, del techo, de las etiquetas de los equipos o del espacio de instalación, por favor envíelas junto con este formulario.
-      </p>
-    </fieldset>
-
-    <br>
-
-    <div id="wizard-nav" align="center">
-      <button type="button" id="btn-prev" disabled>Anterior</button>
-      <button type="button" id="btn-next">Siguiente</button>
-      <button type="submit" id="btn-submit" hidden>Enviar Cuestionario Técnico</button>
-    </div>
-
-  </form>
-
+  <main>
+    <div id="wizard-progress"></div>
+
+    <form id="solar-form" action="https://formspree.io/f/tu_codigo_aqui" method="POST">
+
+      <!-- PARTE 1: INFORMACIÓN GENERAL DEL CLIENTE -->
+      <fieldset class="wizard-step">
+        <legend>Parte 1: Información general del cliente</legend>
+
+        <p>
+          <label for="nombre-completo">Nombre completo:</label><br>
+          <input type="text" id="nombre-completo" name="Nombre completo o razón social" required>
+        </p>
+
+        <p>
+          <label for="departamento">Departamento:</label><br>
+          <select id="departamento" name="Departamento" required>
+            <option value="">Seleccione un departamento</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="ciudad">Ciudad o municipio:</label><br>
+          <select id="ciudad" name="Ciudad o municipio" required disabled>
+            <option value="">Primero seleccione un departamento</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="direccion">¿Cuál es la dirección o ubicación aproximada del lugar donde desea instalar el sistema solar?</label><br>
+          <input type="text" id="direccion" name="¿Cuál es la dirección o ubicación aproximada del lugar donde desea instalar el sistema solar?">
+        </p>
+
+        <p>
+          <span>¿El inmueble es?</span><br>
+          <label><input type="radio" name="¿El inmueble es?" value="Casa"> Casa</label><br>
+          <label><input type="radio" name="¿El inmueble es?" value="Apartamento"> Apartamento</label><br>
+          <label><input type="radio" name="¿El inmueble es?" value="Finca o casa campestre"> Finca o casa campestre</label><br>
+          <label><input type="radio" name="¿El inmueble es?" value="Local comercial"> Local comercial</label><br>
+          <label><input type="radio" name="¿El inmueble es?" value="Bodega"> Bodega</label><br>
+          <label><input type="radio" name="¿El inmueble es?" value="Espacio abierto o terreno disponible"> Espacio abierto o terreno disponible</label><br>
+          <label><input type="radio" name="¿El inmueble es?" value="Otro"> Otro:</label>
+          <input type="text" name="¿El inmueble es? - Otro" placeholder="Especifique">
+        </p>
+
+        <p>
+          <span>¿El inmueble es propio o arrendado?</span><br>
+          <label><input type="radio" name="¿El inmueble es propio o arrendado?" value="Propio"> Propio</label><br>
+          <label><input type="radio" name="¿El inmueble es propio o arrendado?" value="Arrendado"> Arrendado</label>
+        </p>
+
+        <p>
+          <span>¿Es una construcción terminada o todavía está en construcción?</span><br>
+          <label><input type="radio" name="¿Es una construcción terminada o todavía está en construcción?" value="Terminada"> Terminada</label><br>
+          <label><input type="radio" name="¿Es una construcción terminada o todavía está en construcción?" value="En construcción"> En construcción</label>
+        </p>
+
+        <p>
+          <label for="personas-inmueble">¿Cuántas personas habitan o utilizan normalmente el inmueble? (Número de personas)</label><br>
+          <input type="number" id="personas-inmueble" name="¿Cuántas personas habitan o utilizan normalmente el inmueble? (Número de personas)" min="0" step="1">
+        </p>
+      </fieldset>
+
+      <!-- PARTE 2: OBJETIVO PRINCIPAL DEL SISTEMA SOLAR -->
+      <fieldset class="wizard-step">
+        <legend>Parte 2: Objetivo principal del sistema solar</legend>
+
+        <p>
+          <span>¿Cuál es el objetivo principal que busca con el sistema solar? (Puede marcar varias)</span><br>
+          <label><input type="checkbox" name="Objetivo principal" value="Reducir o eliminar el cobro de la factura de energía"> Reducir o eliminar el cobro de la factura de energía</label><br>
+          <label><input type="checkbox" name="Objetivo principal" value="Contar con respaldo eléctrico ante cortes o fallas de energía"> Contar con respaldo eléctrico ante cortes o fallas de energía</label><br>
+          <label><input type="checkbox" name="Objetivo principal" value="Tener energía en una zona sin red eléctrica o con red inestable"> Tener energía en una zona sin red eléctrica o con red inestable</label><br>
+          <label><input type="checkbox" name="Objetivo principal" value="Aumentar la autonomía energética y protegerse de alzas en las tarifas"> Aumentar la autonomía energética y protegerse de alzas en las tarifas</label><br>
+          <label><input type="checkbox" name="Objetivo principal" value="Sostenibilidad / cuidado del medio ambiente"> Sostenibilidad / cuidado del medio ambiente</label><br>
+          <label><input type="checkbox" name="Objetivo principal" value="Otro"> Otro:</label>
+          <input type="text" name="Objetivo principal - Otro" placeholder="Especifique">
+        </p>
+
+        <p>
+          <span>¿Desea que el sistema solar funcione únicamente durante el día o también durante la noche?</span><br>
+          <label><input type="radio" name="¿Desea que el sistema solar funcione únicamente durante el día o también durante la noche?" value="Solo durante el día"> Solo durante el día</label><br>
+          <label><input type="radio" name="¿Desea que el sistema solar funcione únicamente durante el día o también durante la noche?" value="Día y noche (con baterías)"> Día y noche (con baterías)</label>
+        </p>
+
+        <p>
+          <span>¿Necesita que los equipos sigan funcionando automáticamente cuando se interrumpa el servicio eléctrico?</span><br>
+          <label><input type="radio" name="¿Necesita que los equipos sigan funcionando automáticamente cuando se interrumpa el servicio eléctrico?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Necesita que los equipos sigan funcionando automáticamente cuando se interrumpa el servicio eléctrico?" value="No"> No</label>
+        </p>
+
+        <p>
+          <span>Cuando se vaya la energía de la red, ¿desea mantener funcionando toda la vivienda o solamente algunos equipos esenciales?</span><br>
+          <label><input type="radio" name="Cuando se vaya la energía de la red, ¿desea mantener funcionando toda la vivienda o solamente algunos equipos esenciales?" value="Toda la vivienda"> Toda la vivienda</label><br>
+          <label><input type="radio" name="Cuando se vaya la energía de la red, ¿desea mantener funcionando toda la vivienda o solamente algunos equipos esenciales?" value="Solo equipos esenciales"> Solo equipos esenciales</label><br>
+          <label for="equipos-esenciales">Especifique si es solo algunos:</label><br>
+          <input type="text" id="equipos-esenciales" name="Especifique si es solo algunos">
+        </p>
+
+        <p>
+          <span>¿Qué tanta importancia tiene para usted tener autonomía energética?</span><br>
+          <label><input type="radio" name="¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Muy alta (prioridad principal)"> Muy alta (prioridad principal)</label><br>
+          <label><input type="radio" name="¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Alta"> Alta</label><br>
+          <label><input type="radio" name="¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Media"> Media</label><br>
+          <label><input type="radio" name="¿Qué tanta importancia tiene para usted tener autonomía energética?" value="Baja (principalmente ahorro)"> Baja (principalmente ahorro)</label>
+        </p>
+
+        <p>
+          <span>¿Está buscando reducir al máximo su factura o realizar una inversión inicial moderada con un ahorro progresivo?</span><br>
+          <label><input type="radio" name="¿Está buscando reducir al máximo su factura o realizar una inversión inicial moderada con un ahorro progresivo?" value="Reducir al máximo la factura (inversión mayor)"> Reducir al máximo la factura (inversión mayor)</label><br>
+          <label><input type="radio" name="¿Está buscando reducir al máximo su factura o realizar una inversión inicial moderada con un ahorro progresivo?" value="Inversión inicial moderada con ahorro progresivo"> Inversión inicial moderada con ahorro progresivo</label><br>
+          <label><input type="radio" name="¿Está buscando reducir al máximo su factura o realizar una inversión inicial moderada con un ahorro progresivo?" value="Aún no lo tengo claro"> Aún no lo tengo claro</label>
+        </p>
+      </fieldset>
+
+      <!-- PARTE 3: TIPO DE SISTEMA Y CONEXIÓN A LA RED ELÉCTRICA -->
+      <fieldset class="wizard-step">
+        <legend>Parte 3: Tipo de sistema y conexión a la red eléctrica</legend>
+
+        <p>
+          <span>¿Su prioridad es reducir el consumo de energía facturado por la empresa prestadora del servicio?</span><br>
+          <label><input type="radio" name="¿Su prioridad es reducir el consumo de energía facturado por la empresa prestadora del servicio?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Su prioridad es reducir el consumo de energía facturado por la empresa prestadora del servicio?" value="No"> No</label>
+        </p>
+
+        <p>
+          <span>¿Está de acuerdo con que el sistema deje de suministrar energía durante un apagón, si no cuenta con respaldo adicional?</span><br>
+          <label><input type="radio" name="¿Está de acuerdo con que el sistema deje de suministrar energía durante un apagón, si no cuenta con respaldo adicional?" value="Sí, lo acepto"> Sí, lo acepto</label><br>
+          <label><input type="radio" name="¿Está de acuerdo con que el sistema deje de suministrar energía durante un apagón, si no cuenta con respaldo adicional?" value="No, necesito respaldo"> No, necesito respaldo</label>
+        </p>
+
+        <p>
+          <span>¿Necesita que la propiedad funcione sin conexión a la red eléctrica?</span><br>
+          <label><input type="radio" name="¿Necesita que la propiedad funcione sin conexión a la red eléctrica?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Necesita que la propiedad funcione sin conexión a la red eléctrica?" value="No"> No</label>
+        </p>
+
+        <p>
+          <span>¿Desea almacenar energía en baterías para utilizarla durante la noche y en días de baja generación solar?</span><br>
+          <label><input type="radio" name="¿Desea almacenar energía en baterías para utilizarla durante la noche y en días de baja generación solar?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Desea almacenar energía en baterías para utilizarla durante la noche y en días de baja generación solar?" value="No"> No</label>
+        </p>
+
+        <p>
+          <span>¿Desea ahorrar en la factura y, al mismo tiempo, tener baterías para contar con electricidad cuando falle la red?</span><br>
+          <label><input type="radio" name="¿Desea ahorrar en la factura y, al mismo tiempo, tener baterías para contar con electricidad cuando falle la red?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Desea ahorrar en la factura y, al mismo tiempo, tener baterías para contar con electricidad cuando falle la red?" value="No"> No</label>
+        </p>
+
+        <p>
+          <span>¿Le interesa tener respaldo automático para determinados circuitos de la vivienda?</span><br>
+          <label><input type="radio" name="¿Le interesa tener respaldo automático para determinados circuitos de la vivienda?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Le interesa tener respaldo automático para determinados circuitos de la vivienda?" value="No"> No</label>
+        </p>
+
+        <p>
+          <span>¿Actualmente tiene servicio de energía eléctrica?</span><br>
+          <label><input type="radio" name="¿Actualmente tiene servicio de energía eléctrica?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Actualmente tiene servicio de energía eléctrica?" value="No"> No</label>
+        </p>
+
+        <p>
+          <label for="empresa-energia">¿Cuál es la empresa prestadora del servicio de energía eléctrica?</label><br>
+          <input type="text" id="empresa-energia" name="¿Cuál es la empresa prestadora del servicio de energía eléctrica?">
+        </p>
+
+        <p>
+          <span>¿Tiene contador o medidor bidireccional?</span><br>
+          <label><input type="radio" name="¿Tiene contador o medidor bidireccional?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Tiene contador o medidor bidireccional?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Tiene contador o medidor bidireccional?" value="No lo sé"> No lo sé</label>
+        </p>
+
+        <p>
+          <span>¿Su instalación eléctrica es monofásica, bifásica o trifásica?</span><br>
+          <label><input type="radio" name="¿Su instalación eléctrica es monofásica, bifásica o trifásica?" value="Monofásica"> Monofásica</label><br>
+          <label><input type="radio" name="¿Su instalación eléctrica es monofásica, bifásica o trifásica?" value="Bifásica"> Bifásica</label><br>
+          <label><input type="radio" name="¿Su instalación eléctrica es monofásica, bifásica o trifásica?" value="Trifásica"> Trifásica</label><br>
+          <label><input type="radio" name="¿Su instalación eléctrica es monofásica, bifásica o trifásica?" value="No lo sé (se puede verificar)"> No lo sé (se puede verificar)</label>
+        </p>
+
+        <p>
+          <span>¿Desea que los excedentes de energía solar puedan entregarse a la red eléctrica, si la configuración y las condiciones de conexión lo permiten?</span><br>
+          <label><input type="radio" name="¿Desea que los excedentes de energía solar puedan entregarse a la red eléctrica, si la configuración y las condiciones de conexión lo permiten?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Desea que los excedentes de energía solar puedan entregarse a la red eléctrica, si la configuración y las condiciones de conexión lo permiten?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Desea que los excedentes de energía solar puedan entregarse a la red eléctrica, si la configuración y las condiciones de conexión lo permiten?" value="Me interesa pero no estoy seguro"> Me interesa pero no estoy seguro</label>
+        </p>
+      </fieldset>
+
+      <!-- PARTE 4: CONSUMO ELÉCTRICO Y FACTURACIÓN -->
+      <fieldset class="wizard-step">
+        <legend>Parte 4: Consumo eléctrico y facturación</legend>
+
+        <p>
+          <span>¿Cuál es el valor promedio mensual de su factura de energía? (En pesos colombianos - COP)</span><br>
+          <label><input type="radio" name="¿Cuál es el valor promedio mensual de su factura de energía? (En pesos colombianos - COP)" value="Menos de $150.000"> Menos de $150.000</label><br>
+          <label><input type="radio" name="¿Cuál es el valor promedio mensual de su factura de energía? (En pesos colombianos - COP)" value="$150.000 - $300.000"> $150.000 - $300.000</label><br>
+          <label><input type="radio" name="¿Cuál es el valor promedio mensual de su factura de energía? (En pesos colombianos - COP)" value="$300.000 - $600.000"> $300.000 - $600.000</label><br>
+          <label><input type="radio" name="¿Cuál es el valor promedio mensual de su factura de energía? (En pesos colombianos - COP)" value="$600.000 - $1.200.000"> $600.000 - $1.200.000</label><br>
+          <label><input type="radio" name="¿Cuál es el valor promedio mensual de su factura de energía? (En pesos colombianos - COP)" value="Más de $1.200.000"> Más de $1.200.000</label><br>
+          <label><input type="radio" name="¿Cuál es el valor promedio mensual de su factura de energía? (En pesos colombianos - COP)" value="Valor aproximado"> Valor aproximado:</label>
+          <input type="number" name="Valor promedio mensual de la factura (COP aproximado)" min="0" step="1000">
+        </p>
+
+        <p>
+          <label for="consumo-kwh">¿Cuál es su consumo promedio mensual en kilovatios hora (kWh)?</label><br>
+          <input type="text" id="consumo-kwh" name="¿Cuál es su consumo promedio mensual en kilovatios hora (kWh)?">
+        </p>
+
+        <p>
+          <label for="estrato-tarifa">¿Qué estrato socioeconómico o tarifa figura en su factura?</label><br>
+          <input type="text" id="estrato-tarifa" name="¿Qué estrato socioeconómico o tarifa figura en su factura?">
+        </p>
+
+        <p>
+          <span>¿Puede compartir una fotografía de su última factura de energía?</span><br>
+          <label><input type="radio" name="¿Puede compartir una fotografía de su última factura de energía?" value="Sí, la enviaré por WhatsApp / correo"> Sí, la enviaré por WhatsApp / correo</label><br>
+          <label><input type="radio" name="¿Puede compartir una fotografía de su última factura de energía?" value="No por el momento"> No por el momento</label><br>
+          <label for="factura-archivo">Adjuntar factura (opcional):</label><br>
+          <input type="file" id="factura-archivo" name="Adjuntar factura" accept="image/*,.pdf">
+        </p>
+
+        <p>
+          <span>¿El consumo es constante durante todo el año o aumenta en determinadas temporadas?</span><br>
+          <label><input type="radio" name="¿El consumo es constante durante todo el año o aumenta en determinadas temporadas?" value="Constante todo el año"> Constante todo el año</label><br>
+          <label><input type="radio" name="¿El consumo es constante durante todo el año o aumenta en determinadas temporadas?" value="Aumenta en temporada de calor (aires)"> Aumenta en temporada de calor (aires)</label><br>
+          <label><input type="radio" name="¿El consumo es constante durante todo el año o aumenta en determinadas temporadas?" value="Aumenta en otras temporadas"> Aumenta en otras temporadas:</label>
+          <input type="text" name="Aumenta en otras temporadas (detalle)" placeholder="Especifique">
+        </p>
+
+        <p>
+          <span>¿Durante qué horario consume más energía?</span><br>
+          <label><input type="radio" name="¿Durante qué horario consume más energía?" value="Mañana"> Mañana</label><br>
+          <label><input type="radio" name="¿Durante qué horario consume más energía?" value="Tarde"> Tarde</label><br>
+          <label><input type="radio" name="¿Durante qué horario consume más energía?" value="Noche"> Noche</label><br>
+          <label><input type="radio" name="¿Durante qué horario consume más energía?" value="Todo el día de forma similar"> Todo el día de forma similar</label>
+        </p>
+
+        <p>
+          <span>¿Tiene pensado adquirir nuevos equipos eléctricos próximamente?</span><br>
+          <label><input type="radio" name="¿Tiene pensado adquirir nuevos equipos eléctricos próximamente?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Tiene pensado adquirir nuevos equipos eléctricos próximamente?" value="Sí"> Sí:</label>
+          <input type="text" name="Nuevos equipos próximamente (detalle)" placeholder="Especifique">
+        </p>
+      </fieldset>
+
+      <!-- PARTE 5: CARGAS Y EQUIPOS A ALIMENTAR -->
+      <fieldset class="wizard-step">
+        <legend>Parte 5: Cargas y equipos a alimentar</legend>
+
+        <p>
+          <label for="equipos-actuales">¿Qué equipos eléctricos o electrónicos posee actualmente en el inmueble?</label><br>
+          <textarea id="equipos-actuales" name="¿Qué equipos eléctricos o electrónicos posee actualmente en el inmueble?"></textarea>
+        </p>
+
+        <p>
+          <span>¿Desea alimentar todos los equipos de la vivienda o solamente algunos?</span><br>
+          <label><input type="radio" name="¿Desea alimentar todos los equipos de la vivienda o solamente algunos?" value="Todos los equipos"> Todos los equipos</label><br>
+          <label><input type="radio" name="¿Desea alimentar todos los equipos de la vivienda o solamente algunos?" value="Solo algunos (especificar abajo)"> Solo algunos (especificar abajo)</label>
+        </p>
+
+        <p>Detalle de equipos principales (si aplica):</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Equipo</th>
+              <th>Cantidad</th>
+              <th>Potencia aproximada (W)</th>
+              <th>Horas de uso al día</th>
+              <th>¿Esencial?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><input type="text" name="Equipo fila 1"></td>
+              <td><input type="number" name="Cantidad fila 1" min="0" step="1"></td>
+              <td><input type="text" name="Potencia fila 1"></td>
+              <td><input type="text" name="Horas fila 1"></td>
+              <td><input type="checkbox" name="Esencial fila 1" value="Sí"></td>
+            </tr>
+            <tr>
+              <td><input type="text" name="Equipo fila 2"></td>
+              <td><input type="number" name="Cantidad fila 2" min="0" step="1"></td>
+              <td><input type="text" name="Potencia fila 2"></td>
+              <td><input type="text" name="Horas fila 2"></td>
+              <td><input type="checkbox" name="Esencial fila 2" value="Sí"></td>
+            </tr>
+            <tr>
+              <td><input type="text" name="Equipo fila 3"></td>
+              <td><input type="number" name="Cantidad fila 3" min="0" step="1"></td>
+              <td><input type="text" name="Potencia fila 3"></td>
+              <td><input type="text" name="Horas fila 3"></td>
+              <td><input type="checkbox" name="Esencial fila 3" value="Sí"></td>
+            </tr>
+            <tr>
+              <td><input type="text" name="Equipo fila 4"></td>
+              <td><input type="number" name="Cantidad fila 4" min="0" step="1"></td>
+              <td><input type="text" name="Potencia fila 4"></td>
+              <td><input type="text" name="Horas fila 4"></td>
+              <td><input type="checkbox" name="Esencial fila 4" value="Sí"></td>
+            </tr>
+            <tr>
+              <td><input type="text" name="Equipo fila 5"></td>
+              <td><input type="number" name="Cantidad fila 5" min="0" step="1"></td>
+              <td><input type="text" name="Potencia fila 5"></td>
+              <td><input type="text" name="Horas fila 5"></td>
+              <td><input type="checkbox" name="Esencial fila 5" value="Sí"></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>
+          <span>¿Cuenta con aires acondicionados?</span><br>
+          <label><input type="radio" name="¿Cuenta con aires acondicionados?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Cuenta con aires acondicionados?" value="Sí"> Sí:</label>
+          <input type="text" name="Aires acondicionados (cantidad, BTU, inverter o convencional)" placeholder="Cantidad, BTU, inverter o convencional">
+        </p>
+
+        <p>
+          <span>¿La nevera es convencional o inverter?</span><br>
+          <label><input type="radio" name="¿La nevera es convencional o inverter?" value="Convencional"> Convencional</label><br>
+          <label><input type="radio" name="¿La nevera es convencional o inverter?" value="Inverter"> Inverter</label><br>
+          <label><input type="radio" name="¿La nevera es convencional o inverter?" value="No lo sé"> No lo sé</label>
+        </p>
+
+        <p>
+          <span>¿Cuenta con motobomba, bomba de agua, pozo profundo, nevera comercial o congelador?</span><br>
+          <label><input type="radio" name="¿Cuenta con motobomba, bomba de agua, pozo profundo, nevera comercial o congelador?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Cuenta con motobomba, bomba de agua, pozo profundo, nevera comercial o congelador?" value="Sí"> Sí:</label>
+          <input type="text" name="Motobomba, bomba o equipos especiales (detalle)" placeholder="Especifique">
+        </p>
+
+        <p>
+          <span>¿Los equipos funcionan simultáneamente?</span><br>
+          <label><input type="radio" name="¿Los equipos funcionan simultáneamente?" value="Sí, la mayoría al mismo tiempo"> Sí, la mayoría al mismo tiempo</label><br>
+          <label><input type="radio" name="¿Los equipos funcionan simultáneamente?" value="No, se usan en diferentes momentos"> No, se usan en diferentes momentos</label><br>
+          <label><input type="radio" name="¿Los equipos funcionan simultáneamente?" value="Depende"> Depende</label>
+        </p>
+
+        <p>
+          <span>¿Tiene las placas de características o referencias de los equipos? / ¿Puede enviar fotos de las etiquetas?</span><br>
+          <label><input type="radio" name="¿Tiene las placas de características o referencias de los equipos? / ¿Puede enviar fotos de las etiquetas?" value="Sí, puedo enviar fotos de las etiquetas"> Sí, puedo enviar fotos de las etiquetas</label><br>
+          <label><input type="radio" name="¿Tiene las placas de características o referencias de los equipos? / ¿Puede enviar fotos de las etiquetas?" value="No"> No</label>
+        </p>
+      </fieldset>
+
+      <!-- PARTE 6: AUTONOMÍA Y RESPALDO (EN CASO DE CORTE DE ENERGÍA) -->
+      <fieldset class="wizard-step">
+        <legend>Parte 6: Autonomía y respaldo (en caso de corte de energía)</legend>
+
+        <p>
+          <span>Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?</span><br>
+          <label><input type="radio" name="Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?" value="2 a 4 horas"> 2 a 4 horas</label><br>
+          <label><input type="radio" name="Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?" value="4 a 8 horas"> 4 a 8 horas</label><br>
+          <label><input type="radio" name="Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?" value="8 a 12 horas"> 8 a 12 horas</label><br>
+          <label><input type="radio" name="Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?" value="12 a 24 horas"> 12 a 24 horas</label><br>
+          <label><input type="radio" name="Si se va la energía eléctrica, ¿cuántas horas necesita que funcione el sistema?" value="Más de 24 horas"> Más de 24 horas</label>
+        </p>
+
+        <p>
+          <span>¿Necesita respaldo durante toda la noche?</span><br>
+          <label><input type="radio" name="¿Necesita respaldo durante toda la noche?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Necesita respaldo durante toda la noche?" value="No"> No</label>
+        </p>
+
+        <p>
+          <span>¿Desea mantener funcionando los aires acondicionados durante un apagón?</span><br>
+          <label><input type="radio" name="¿Desea mantener funcionando los aires acondicionados durante un apagón?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Desea mantener funcionando los aires acondicionados durante un apagón?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Desea mantener funcionando los aires acondicionados durante un apagón?" value="Solo uno / algunos"> Solo uno / algunos</label>
+        </p>
+
+        <p>
+          <span>¿Desea alimentar nevera, iluminación, televisores, internet y otros equipos esenciales?</span><br>
+          <label><input type="radio" name="¿Desea alimentar nevera, iluminación, televisores, internet y otros equipos esenciales?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Desea alimentar nevera, iluminación, televisores, internet y otros equipos esenciales?" value="No"> No</label>
+        </p>
+
+        <p>
+          <span>¿Estaría dispuesto a limitar el uso de ciertos equipos para prolongar la autonomía de las baterías?</span><br>
+          <label><input type="radio" name="¿Estaría dispuesto a limitar el uso de ciertos equipos para prolongar la autonomía de las baterías?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Estaría dispuesto a limitar el uso de ciertos equipos para prolongar la autonomía de las baterías?" value="No"> No</label>
+        </p>
+
+        <p>
+          <span>¿Desea que las baterías se recarguen con los paneles solares durante el día y, si el equipo lo permite, con la red eléctrica cuando sea necesario?</span><br>
+          <label><input type="radio" name="¿Desea que las baterías se recarguen con los paneles solares durante el día y, si el equipo lo permite, con la red eléctrica cuando sea necesario?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Desea que las baterías se recarguen con los paneles solares durante el día y, si el equipo lo permite, con la red eléctrica cuando sea necesario?" value="Solo con paneles solares"> Solo con paneles solares</label><br>
+          <label><input type="radio" name="¿Desea que las baterías se recarguen con los paneles solares durante el día y, si el equipo lo permite, con la red eléctrica cuando sea necesario?" value="No estoy seguro"> No estoy seguro</label>
+        </p>
+      </fieldset>
+
+      <!-- PARTE 7: ESPACIO FÍSICO, CONDICIONES DE INSTALACIÓN Y UBICACIÓN -->
+      <fieldset class="wizard-step">
+        <legend>Parte 7: Espacio físico, condiciones de instalación y ubicación</legend>
+
+        <p>
+          <span>¿Dónde desea instalar los paneles solares?</span><br>
+          <label><input type="radio" name="¿Dónde desea instalar los paneles solares?" value="Techo de la casa"> Techo de la casa</label><br>
+          <label><input type="radio" name="¿Dónde desea instalar los paneles solares?" value="Terraza"> Terraza</label><br>
+          <label><input type="radio" name="¿Dónde desea instalar los paneles solares?" value="Cubierta metálica"> Cubierta metálica</label><br>
+          <label><input type="radio" name="¿Dónde desea instalar los paneles solares?" value="Placa de concreto"> Placa de concreto</label><br>
+          <label><input type="radio" name="¿Dónde desea instalar los paneles solares?" value="Patio"> Patio</label><br>
+          <label><input type="radio" name="¿Dónde desea instalar los paneles solares?" value="Terreno abierto"> Terreno abierto</label><br>
+          <label><input type="radio" name="¿Dónde desea instalar los paneles solares?" value="Estructura independiente"> Estructura independiente</label>
+        </p>
+
+        <p>
+          <label for="area-espacio">¿Qué área aproximada o espacio disponible estima que tiene para la instalación?</label><br>
+          <input type="text" id="area-espacio" name="¿Qué área aproximada o espacio disponible estima que tiene para la instalación?">
+        </p>
+
+        <p>
+          <span>¿El techo / espacio recibe sol durante todo el día?</span><br>
+          <label><input type="radio" name="¿El techo / espacio recibe sol durante todo el día?" value="Sí, todo el día"> Sí, todo el día</label><br>
+          <label><input type="radio" name="¿El techo / espacio recibe sol durante todo el día?" value="Mayor parte del día"> Mayor parte del día</label><br>
+          <label><input type="radio" name="¿El techo / espacio recibe sol durante todo el día?" value="Solo algunas horas"> Solo algunas horas</label><br>
+          <label><input type="radio" name="¿El techo / espacio recibe sol durante todo el día?" value="No lo sé con certeza"> No lo sé con certeza</label>
+        </p>
+
+        <p>
+          <span>¿Existen árboles, edificios o estructuras que generen sombras?</span><br>
+          <label><input type="radio" name="¿Existen árboles, edificios o estructuras que generen sombras?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Existen árboles, edificios o estructuras que generen sombras?" value="Sí"> Sí:</label>
+          <input type="text" name="Sombras (detalle)" placeholder="Especifique">
+        </p>
+
+        <p>
+          <span>¿Existen humedades, filtraciones o daños actuales en el techo o cubierta?</span><br>
+          <label><input type="radio" name="¿Existen humedades, filtraciones o daños actuales en el techo o cubierta?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Existen humedades, filtraciones o daños actuales en el techo o cubierta?" value="Sí"> Sí:</label>
+          <input type="text" name="Humedades, filtraciones o daños (detalle)" placeholder="Especifique">
+        </p>
+
+        <p>
+          <span>¿La estructura está en buenas condiciones para soportar los paneles?</span><br>
+          <label><input type="radio" name="¿La estructura está en buenas condiciones para soportar los paneles?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿La estructura está en buenas condiciones para soportar los paneles?" value="No estoy seguro"> No estoy seguro</label><br>
+          <label><input type="radio" name="¿La estructura está en buenas condiciones para soportar los paneles?" value="Requiere revisión"> Requiere revisión</label>
+        </p>
+
+        <p>
+          <span>¿El lugar tiene acceso para transportar e instalar los equipos?</span><br>
+          <label><input type="radio" name="¿El lugar tiene acceso para transportar e instalar los equipos?" value="Sí, acceso fácil"> Sí, acceso fácil</label><br>
+          <label><input type="radio" name="¿El lugar tiene acceso para transportar e instalar los equipos?" value="Acceso limitado / dificultoso"> Acceso limitado / dificultoso</label>
+        </p>
+
+        <p>
+          <span>¿Tiene fotografías del techo o espacio donde desea realizar la instalación?</span><br>
+          <label><input type="radio" name="¿Tiene fotografías del techo o espacio donde desea realizar la instalación?" value="Sí, las enviaré"> Sí, las enviaré</label><br>
+          <label><input type="radio" name="¿Tiene fotografías del techo o espacio donde desea realizar la instalación?" value="No por el momento"> No por el momento</label><br>
+          <label for="fotos-techo-archivos">Subir fotografías (opcional):</label><br>
+          <input type="file" id="fotos-techo-archivos" name="Fotografías del techo" accept="image/*" multiple>
+        </p>
+
+        <p>
+          <span>¿Está dispuesto a instalar una estructura metálica independiente si no cuenta con cubierta disponible?</span><br>
+          <label><input type="radio" name="¿Está dispuesto a instalar una estructura metálica independiente si no cuenta con cubierta disponible?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Está dispuesto a instalar una estructura metálica independiente si no cuenta con cubierta disponible?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Está dispuesto a instalar una estructura metálica independiente si no cuenta con cubierta disponible?" value="Depende del costo"> Depende del costo</label>
+        </p>
+      </fieldset>
+
+      <!-- PARTE 8: PRESUPUESTO, INVERSIÓN Y EXPECTATIVA ECONÓMICA -->
+      <fieldset class="wizard-step">
+        <legend>Parte 8: Presupuesto, inversión y expectativa económica</legend>
+
+        <p>
+          <label for="presupuesto-estimado">¿Cuenta con un presupuesto aproximado estimado para este proyecto?</label><br>
+          <input type="text" id="presupuesto-estimado" name="¿Cuenta con un presupuesto aproximado estimado para este proyecto?">
+        </p>
+
+        <p>
+          <label for="rango-inversion">¿Cuál es el rango de inversión que considera viable?</label><br>
+          <input type="text" id="rango-inversion" name="¿Cuál es el rango de inversión que considera viable?">
+        </p>
+
+        <p>
+          <span>¿Tiene pensado realizar el pago de contado o necesita financiación?</span><br>
+          <label><input type="radio" name="¿Tiene pensado realizar el pago de contado o necesita financiación?" value="Contado"> Contado</label><br>
+          <label><input type="radio" name="¿Tiene pensado realizar el pago de contado o necesita financiación?" value="Financiación"> Financiación</label><br>
+          <label><input type="radio" name="¿Tiene pensado realizar el pago de contado o necesita financiación?" value="Parte contado y parte financiación"> Parte contado y parte financiación</label>
+        </p>
+
+        <p>
+          <span>¿Estaría dispuesto a realizar la instalación por etapas?</span><br>
+          <label><input type="radio" name="¿Estaría dispuesto a realizar la instalación por etapas?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Estaría dispuesto a realizar la instalación por etapas?" value="No"> No</label>
+        </p>
+
+        <p>
+          <span>¿Prefiere una solución económica inicial o una instalación de mayor capacidad que permita futuras ampliaciones?</span><br>
+          <label><input type="radio" name="¿Prefiere una solución económica inicial o una instalación de mayor capacidad que permita futuras ampliaciones?" value="Solución económica inicial"> Solución económica inicial</label><br>
+          <label><input type="radio" name="¿Prefiere una solución económica inicial o una instalación de mayor capacidad que permita futuras ampliaciones?" value="Mayor capacidad con posibilidad de ampliación"> Mayor capacidad con posibilidad de ampliación</label><br>
+          <label><input type="radio" name="¿Prefiere una solución económica inicial o una instalación de mayor capacidad que permita futuras ampliaciones?" value="Me interesa conocer ambas opciones"> Me interesa conocer ambas opciones</label>
+        </p>
+
+        <p>
+          <span>¿Tiene alguna cotización anterior con la cual podamos comparar nuestra propuesta?</span><br>
+          <label><input type="radio" name="¿Tiene alguna cotización anterior con la cual podamos comparar nuestra propuesta?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Tiene alguna cotización anterior con la cual podamos comparar nuestra propuesta?" value="Sí (la puedo compartir)"> Sí (la puedo compartir)</label>
+        </p>
+      </fieldset>
+
+      <!-- PARTE 9: TIEMPO DE EJECUCIÓN Y ALCANCE DEL SERVICIO -->
+      <fieldset class="wizard-step">
+        <legend>Parte 9: Tiempo de ejecución y alcance del servicio</legend>
+
+        <p>
+          <span>¿En qué plazo estima realizar la instalación?</span><br>
+          <label><input type="radio" name="¿En qué plazo estima realizar la instalación?" value="Inmediato (este mes)"> Inmediato (este mes)</label><br>
+          <label><input type="radio" name="¿En qué plazo estima realizar la instalación?" value="1 a 3 meses"> 1 a 3 meses</label><br>
+          <label><input type="radio" name="¿En qué plazo estima realizar la instalación?" value="3 a 6 meses"> 3 a 6 meses</label><br>
+          <label><input type="radio" name="¿En qué plazo estima realizar la instalación?" value="Solo estoy cotizando / evaluando"> Solo estoy cotizando / evaluando</label>
+        </p>
+
+        <p>
+          <span>¿Tiene alguna urgencia o fecha límite?</span><br>
+          <label><input type="radio" name="¿Tiene alguna urgencia o fecha límite?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Tiene alguna urgencia o fecha límite?" value="Sí"> Sí:</label>
+          <input type="text" name="Urgencia o fecha límite (detalle)" placeholder="Especifique">
+        </p>
+
+        <p>
+          <span>¿Desea que la instalación incluya paneles, inversor, baterías, protecciones, cableado y estructura?</span><br>
+          <label><input type="radio" name="¿Desea que la instalación incluya paneles, inversor, baterías, protecciones, cableado y estructura?" value="Sí, instalación completa"> Sí, instalación completa</label><br>
+          <label><input type="radio" name="¿Desea que la instalación incluya paneles, inversor, baterías, protecciones, cableado y estructura?" value="Solo algunos componentes (especificar)"> Solo algunos componentes (especificar)</label>
+        </p>
+
+        <p>
+          <span>¿Desea que se realice la instalación completa con puesta en marcha y pruebas?</span><br>
+          <label><input type="radio" name="¿Desea que se realice la instalación completa con puesta en marcha y pruebas?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Desea que se realice la instalación completa con puesta en marcha y pruebas?" value="No es necesario"> No es necesario</label>
+        </p>
+
+        <p>
+          <span>¿Requiere acompañamiento con trámites, permisos o requisitos técnicos ante el operador de red?</span><br>
+          <label><input type="radio" name="¿Requiere acompañamiento con trámites, permisos o requisitos técnicos ante el operador de red?" value="Sí"> Sí</label><br>
+          <label><input type="radio" name="¿Requiere acompañamiento con trámites, permisos o requisitos técnicos ante el operador de red?" value="No"> No</label><br>
+          <label><input type="radio" name="¿Requiere acompañamiento con trámites, permisos o requisitos técnicos ante el operador de red?" value="No lo sé, necesito asesoría"> No lo sé, necesito asesoría</label>
+        </p>
+
+        <p>
+          <span>¿Le interesa contar con monitoreo de generación y consumo desde el celular?</span><br>
+          <label><input type="radio" name="¿Le interesa contar con monitoreo de generación y consumo desde el celular?" value="Sí, es importante"> Sí, es importante</label><br>
+          <label><input type="radio" name="¿Le interesa contar con monitoreo de generación y consumo desde el celular?" value="Me interesa"> Me interesa</label><br>
+          <label><input type="radio" name="¿Le interesa contar con monitoreo de generación y consumo desde el celular?" value="No es prioritario"> No es prioritario</label>
+        </p>
+      </fieldset>
+
+      <!-- PARTE 10: OBSERVACIONES ADICIONALES Y CONFIRMACIÓN -->
+      <fieldset class="wizard-step">
+        <legend>Parte 10: Observaciones adicionales y confirmación</legend>
+
+        <p>
+          <label for="comentarios-adicionales">¿Desea agregar algún comentario, necesidad especial o información adicional que debamos tener en cuenta?</label><br>
+          <textarea id="comentarios-adicionales" name="Comentarios, necesidades especiales o información adicional"></textarea>
+        </p>
+
+        <p>
+          <label><input type="checkbox" name="Aceptación de términos y política de datos" value="Aceptado" required> Autorizo el tratamiento de mis datos personales para la atención y elaboración de la propuesta técnica y comercial.</label>
+        </p>
+      </fieldset>
+
+      <!-- BOTONES DE NAVEGACIÓN -->
+      <div id="wizard-nav">
+        <button type="button" id="btn-prev">Anterior</button>
+        <button type="button" id="btn-next">Siguiente</button>
+        <button type="submit" id="btn-submit">Enviar levantamiento técnico</button>
+      </div>
+
+    </form>
+  </main>
+
+  <!-- CONTROL DE NAVEGACIÓN DEL WIZARD -->
   <script>
     (function () {
-      const form = document.querySelector('form');
       const steps = Array.from(document.querySelectorAll('.wizard-step'));
-      const progressEl = document.getElementById('wizard-progress');
       const btnPrev = document.getElementById('btn-prev');
       const btnNext = document.getElementById('btn-next');
       const btnSubmit = document.getElementById('btn-submit');
+      const progressEl = document.getElementById('wizard-progress');
+
+      if (!steps.length || !btnNext) return;
+
       let currentStep = 0;
 
-      function getStepTitle(stepEl) {
-        const legend = stepEl.querySelector('legend');
-        return legend ? legend.textContent.trim() : '';
-      }
-
-      function showStep(index) {
-        currentStep = Math.max(0, Math.min(index, steps.length - 1));
-
-        steps.forEach((step, idx) => {
-          step.hidden = idx !== currentStep;
+      function updateWizard() {
+        steps.forEach((step, index) => {
+          step.hidden = index !== currentStep;
         });
 
-        const title = getStepTitle(steps[currentStep]);
-        progressEl.textContent = 'Punto ' + (currentStep + 1) + ' de ' + steps.length + ': ' + title;
+        if (progressEl) {
+          const legend = steps[currentStep].querySelector('legend');
+          const legendText = legend ? legend.textContent.trim() : '';
+          progressEl.textContent = legendText || `Parte ${currentStep + 1} de ${steps.length}`;
+        }
 
-        btnPrev.disabled = currentStep === 0;
+        if (btnPrev) {
+          btnPrev.disabled = currentStep === 0;
+        }
 
         const isLast = currentStep === steps.length - 1;
         btnNext.hidden = isLast;
-        btnSubmit.hidden = !isLast;
-
-        window.scrollTo({ top: 0, behavior: 'auto' });
+        if (btnSubmit) {
+          btnSubmit.hidden = !isLast;
+        }
       }
 
-      function validateCurrentStep() {
-        const currentEl = steps[currentStep];
-        const fields = Array.from(currentEl.querySelectorAll('input, select, textarea'));
-        for (const field of fields) {
-          if (!field.checkValidity()) {
-            field.reportValidity();
+      function validateStep() {
+        const inputs = steps[currentStep].querySelectorAll('input, select, textarea');
+        for (const el of inputs) {
+          if (!el.checkValidity()) {
+            el.reportValidity();
             return false;
           }
         }
         return true;
       }
 
-      btnPrev.addEventListener('click', function () {
-        if (currentStep > 0) {
-          showStep(currentStep - 1);
-        }
-      });
-
       btnNext.addEventListener('click', function () {
-        if (validateCurrentStep() && currentStep < steps.length - 1) {
-          showStep(currentStep + 1);
+        if (!validateStep()) return;
+        if (currentStep < steps.length - 1) {
+          currentStep++;
+          updateWizard();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
         }
       });
 
-      form.addEventListener('submit', function (event) {
-        for (let i = 0; i < steps.length; i++) {
-          const fields = Array.from(steps[i].querySelectorAll('input, select, textarea'));
-          for (const field of fields) {
-            if (!field.checkValidity()) {
-              event.preventDefault();
-              showStep(i);
-              field.reportValidity();
-              return;
-            }
+      if (btnPrev) {
+        btnPrev.addEventListener('click', function () {
+          if (currentStep > 0) {
+            currentStep--;
+            updateWizard();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
           }
-        }
-      });
+        });
+      }
 
-      showStep(0);
+      updateWizard();
+    })();
+  </script>
+
+  <!-- SELECTORES DINÁMICOS DE COLOMBIA (DEPARTAMENTO Y CIUDAD) -->
+  <script>
+    (function () {
+      const depSelect = document.getElementById('departamento');
+      const citySelect = document.getElementById('ciudad');
+      const DATA_URL = 'https://raw.githubusercontent.com/marcovega/colombia-json/master/colombia.min.json';
+
+      if (!depSelect || !citySelect) return;
+
+      let colombiaData = [];
+
+      fetch(DATA_URL)
+        .then((res) => res.json())
+        .then((data) => {
+          colombiaData = data.sort((a, b) => a.departamento.localeCompare(b.departamento, 'es'));
+
+          colombiaData.forEach((item) => {
+            const opt = document.createElement('option');
+            opt.value = item.departamento;
+            opt.textContent = item.departamento;
+            depSelect.appendChild(opt);
+          });
+        })
+        .catch(() => {
+          depSelect.innerHTML = '<option value="">No se pudo cargar la lista</option>';
+        });
+
+      depSelect.addEventListener('change', function () {
+        const selectedDep = this.value;
+        citySelect.innerHTML = '';
+
+        if (!selectedDep) {
+          citySelect.disabled = true;
+          citySelect.innerHTML = '<option value="">Primero seleccione un departamento</option>';
+          return;
+        }
+
+        const found = colombiaData.find((d) => d.departamento === selectedDep);
+        const cities = found ? [...found.ciudades].sort((a, b) => a.localeCompare(b, 'es')) : [];
+
+        citySelect.disabled = false;
+        citySelect.innerHTML = '<option value="">Seleccione una ciudad o municipio</option>';
+
+        cities.forEach((city) => {
+          const opt = document.createElement('option');
+          opt.value = city;
+          opt.textContent = city;
+          citySelect.appendChild(opt);
+        });
+      });
     })();
   </script>
 
