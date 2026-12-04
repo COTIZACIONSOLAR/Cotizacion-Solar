@@ -37,6 +37,66 @@ fieldset.wizard-step select {
     box-shadow 0.25s var(--ease-slow),
     background-color 0.25s var(--ease-slow);
 }
+/* Ocultar el input nativo del navegador */
+.file-input-oculto {
+  display: none;
+}
+
+/* Estilo del botón solar */
+.btn-subir-solar {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 22px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #ffffff;
+  border: 2px solid #f59e0b; /* Borde amarillo solar */
+  border-radius: 8px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.15);
+  margin-top: 6px;
+}
+
+/* Tamaño y color de la flecha */
+.btn-subir-solar .icono-flecha {
+  width: 20px;
+  height: 20px;
+  color: #f59e0b; /* Amarillo solar */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Efecto HOVER al pasar por encima */
+.btn-subir-solar:hover {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: #0f172a;
+  border-color: #fbbf24;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(245, 158, 11, 0.35);
+}
+
+/* Animación de la flecha subiendo en hover */
+.btn-subir-solar:hover .icono-flecha {
+  color: #0f172a;
+  animation: reboteSubida 0.7s infinite alternate ease-in-out;
+}
+
+/* Efecto al hacer clic */
+.btn-subir-solar:active {
+  transform: translateY(0);
+}
+
+@keyframes reboteSubida {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-4px);
+  }
+}
 /* Campos de subir archivo (Factura en Parte 4 y Fotos en Parte 7) */
 fieldset.wizard-step input[type="file"] {
   display: block;
