@@ -25,52 +25,48 @@
       <legend>1. INFORMACIÓN GENERAL DEL CLIENTE</legend>
 
       <p>
-        <label for="nombre">¿Cuál es su nombre completo?</label><br>
+        <label for="nombre">1.1. ¿Cuál es su nombre completo?</label><br>
         <input type="text" id="nombre" name="1.1. ¿Cuál es su nombre completo?" required>
       </p>
 
       <p>
-        <label for="departamento">Departamento:</label><br>
+        <label for="departamento">1.2A. Departamento:</label><br>
         <select id="departamento" name="1.2A. Departamento" required>
           <option value="">Seleccione un departamento</option>
         </select>
       </p>
 
       <p>
-        <label for="ciudad">Ciudad o municipio:</label><br>
+        <label for="ciudad">1.2B. Ciudad o municipio:</label><br>
         <select id="ciudad" name="1.2B. Ciudad o municipio" required disabled>
           <option value="">Primero seleccione un departamento</option>
         </select>
       </p>
 
       <p>
-        <label for="direccion">¿Cuál es la dirección o ubicación aproximada del lugar donde desea instalar el sistema solar?</label><br>
-        <input type="text" id="direccion" name="1.3. ¿Cuál es la dirección o ubicación aproximada del lugar donde desea instalar el sistema solar?">
-      </p>
-      <p>
-        <p>
         <span>1.4. ¿El inmueble es?</span><br>
-        <label><input type="radio" name="1.4. ¿El inmueble es?" value="Casa"> Casa</label><br>
-        <label><input type="radio" name="1.4. ¿El inmueble es?" value="Apartamento"> Apartamento</label><br>
-        <label><input type="radio" name="1.4. ¿El inmueble es?" value="Finca o casa campestre"> Finca o casa campestre</label><br>
-        <label><input type="radio" name="1.4. ¿El inmueble es?" value="Local comercial"> Local comercial</label><br>
-        <label><input type="radio" name="1.4. ¿El inmueble es?" value="Bodega"> Bodega</label><br>
-        <label><input type="radio" name="1.4. ¿El inmueble es?" value="Espacio abierto o terreno disponible"> Espacio abierto o terreno disponible</label><br>
-        <label><input type="radio" name="1.4. ¿El inmueble es?" value="Otro"> Otro:</label>
+        <label><input type="checkbox" name="¿El inmueble es?" value="Casa"> Casa</label><br>
+        <label><input type="checkbox" name="¿El inmueble es?" value="Apartamento"> Apartamento</label><br>
+        <label><input type="checkbox" name="¿El inmueble es?" value="Finca o casa campestre"> Finca o casa campestre</label><br>
+        <label><input type="checkbox" name="¿El inmueble es?" value="Local comercial"> Local comercial</label><br>
+        <label><input type="checkbox" name="¿El inmueble es?" value="Bodega"> Bodega</label><br>
+        <label><input type="checkbox" name="¿El inmueble es?" value="Espacio abierto o terreno disponible"> Espacio abierto o terreno disponible</label><br>
+        <label><input type="checkbox" name="¿El inmueble es?" value="Otro"> Otro:</label>
         <input type="text" name="1.4. ¿El inmueble es? - Otro" placeholder="Especifique">
       </p>
 
       <p>
         <span>1.5. ¿El inmueble es propio o arrendado?</span><br>
-        <label><input type="radio" name="1.5. ¿El inmueble es propio o arrendado?" value="Propio"> Propio</label><br>
-        <label><input type="radio" name="1.5. ¿El inmueble es propio o arrendado?" value="Arrendado"> Arrendado</label>
+        <label><input type="checkbox" name="1.5. ¿El inmueble es propio o arrendado?" value="Propio"> Propio</label><br>
+        <label><input type="checkbox" name="1.5. ¿El inmueble es propio o arrendado?" value="Arrendado"> Arrendado</label>
       </p>
 
       <p>
         <span>1.6. ¿Es una construcción terminada o todavía está en construcción?</span><br>
-        <label><input type="radio" name="1.6. ¿Es una construcción terminada o todavía está en construcción?" value="Terminada"> Terminada</label><br>
-        <label><input type="radio" name="1.6. ¿Es una construcción terminada o todavía está en construcción?" value="En construcción"> En construcción</label>
+        <label><input type="checkbox" name="1.6. ¿Es una construcción terminada o todavía está en construcción?" value="Terminada"> Terminada</label><br>
+        <label><input type="checkbox" name="1.6. ¿Es una construcción terminada o todavía está en construcción?" value="En construcción"> En construcción</label>
       </p>
+
       <p>
         <label for="personas">1.7. ¿Cuántas personas habitan o utilizan normalmente el inmueble? (Número de personas)</label><br>
         <input type="number" id="personas" name="1.7. ¿Cuántas personas habitan o utilizan normalmente el inmueble?" min="1">
@@ -657,120 +653,79 @@
 
   <script>
     (function () {
-      const depSelect = document.getElementById('departamento');
-      const citySelect = document.getElementById('ciudad');
-      const DATA_URL = 'https://raw.githubusercontent.com/marcovega/colombia-json/master/colombia.min.json';
+      const form = document.querySelector('form');
+      const steps = Array.from(document.querySelectorAll('.wizard-step'));
+      const progressEl = document.getElementById('wizard-progress');
+      const btnPrev = document.getElementById('btn-prev');
+      const btnNext = document.getElementById('btn-next');
+      const btnSubmit = document.getElementById('btn-submit');
+      let currentStep = 0;
 
-      let colombiaData = [];
-
-      fetch(DATA_URL)
-        .then((res) => res.json())
-        .then((data) => {
-          colombiaData = data.sort((a, b) => a.departamento.localeCompare(b.departamento, 'es'));
-
-          colombiaData.forEach((item) => {
-            const opt = document.createElement('option');
-            opt.value = item.departamento;
-            opt.textContent = item.departamento;
-            depSelect.appendChild(opt);
-          });
-        })
-        .catch(() => {
-          depSelect.innerHTML = '<option value="">No se pudo cargar la lista</option>';
-        });
-
-      depSelect.addEventListener('change', function () {
-        const selectedDep = this.value;
-        citySelect.innerHTML = '';
-
-        if (!selectedDep) {
-          citySelect.disabled = true;
-          citySelect.innerHTML = '<option value="">Primero seleccione un departamento</option>';
-          return;
-        }
-
-        const found = colombiaData.find((d) => d.departamento === selectedDep);
-        const cities = found ? [...found.ciudades].sort((a, b) => a.localeCompare(b, 'es')) : [];
-
-        citySelect.disabled = false;
-        citySelect.innerHTML = '<option value="">Seleccione una ciudad o municipio</option>';
-
-        cities.forEach((city) => {
-          const opt = document.createElement('option');
-          opt.value = city;
-          opt.textContent = city;
-          citySelect.appendChild(opt);
-        });
-      });
-    })();
-  </script>
-  <script>
-  (function () {
-    const steps = Array.from(document.querySelectorAll('.wizard-step'));
-    const btnPrev = document.getElementById('btn-prev');
-    const btnNext = document.getElementById('btn-next');
-    const btnSubmit = document.getElementById('btn-submit');
-    const progressEl = document.getElementById('wizard-progress');
-
-    if (!steps.length || !btnNext) return;
-
-    let currentStep = 0;
-
-    function updateWizard() {
-      steps.forEach((step, index) => {
-        step.hidden = index !== currentStep;
-      });
-
-      if (progressEl) {
-        const legend = steps[currentStep].querySelector('legend');
-        const legendText = legend ? legend.textContent.trim() : '';
-        progressEl.textContent = `Punto ${currentStep + 1} de ${steps.length}${legendText ? `: ${legendText}` : ''}`;
+      function getStepTitle(stepEl) {
+        const legend = stepEl.querySelector('legend');
+        return legend ? legend.textContent.trim() : '';
       }
 
-      if (btnPrev) {
+      function showStep(index) {
+        currentStep = Math.max(0, Math.min(index, steps.length - 1));
+
+        steps.forEach((step, idx) => {
+          step.hidden = idx !== currentStep;
+        });
+
+        const title = getStepTitle(steps[currentStep]);
+        progressEl.textContent = 'Punto ' + (currentStep + 1) + ' de ' + steps.length + ': ' + title;
+
         btnPrev.disabled = currentStep === 0;
-      }
 
-      const isLast = currentStep === steps.length - 1;
-      btnNext.hidden = isLast;
-      if (btnSubmit) {
+        const isLast = currentStep === steps.length - 1;
+        btnNext.hidden = isLast;
         btnSubmit.hidden = !isLast;
-      }
-    }
 
-    function validateStep() {
-      const inputs = steps[currentStep].querySelectorAll('input, select, textarea');
-      for (const el of inputs) {
-        if (!el.checkValidity()) {
-          el.reportValidity();
-          return false;
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      }
+
+      function validateCurrentStep() {
+        const currentEl = steps[currentStep];
+        const fields = Array.from(currentEl.querySelectorAll('input, select, textarea'));
+        for (const field of fields) {
+          if (!field.checkValidity()) {
+            field.reportValidity();
+            return false;
+          }
         }
+        return true;
       }
-      return true;
-    }
 
-    btnNext.addEventListener('click', function () {
-      if (!validateStep()) return;
-      if (currentStep < steps.length - 1) {
-        currentStep++;
-        updateWizard();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      }
-    });
-
-    if (btnPrev) {
       btnPrev.addEventListener('click', function () {
         if (currentStep > 0) {
-          currentStep--;
-          updateWizard();
-          window.scrollTo({ top: 0, behavior: 'smooth' });
+          showStep(currentStep - 1);
         }
       });
-    }
 
-    updateWizard();
-  })();
-</script>
+      btnNext.addEventListener('click', function () {
+        if (validateCurrentStep() && currentStep < steps.length - 1) {
+          showStep(currentStep + 1);
+        }
+      });
+
+      form.addEventListener('submit', function (event) {
+        for (let i = 0; i < steps.length; i++) {
+          const fields = Array.from(steps[i].querySelectorAll('input, select, textarea'));
+          for (const field of fields) {
+            if (!field.checkValidity()) {
+              event.preventDefault();
+              showStep(i);
+              field.reportValidity();
+              return;
+            }
+          }
+        }
+      });
+
+      showStep(0);
+    })();
+  </script>
 
 </body>
 </html>
