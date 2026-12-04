@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Solicitud Recibida! - Cotización Solar</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    :root {
+      --azul-principal: #1d63ed;
+      --azul-hover: #154ec2;
+      --azul-suave: #eff6ff;
+      --fondo-pagina: #f8fafc;
+      --tarjeta-blanca: #ffffff;
+      --borde-gris: #e2e8f0;
+      --texto-oscuro: #1e293b;
+      --texto-secundario: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--fondo-pagina);
+      color: var(--texto-oscuro);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .thank-you-card {
+      background: var(--tarjeta-blanca);
+      border: 1px solid var(--borde-gris);
+      border-radius: 16px;
+      max-width: 580px;
+      width: 100%;
+      padding: 44px 36px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Ícono circular azul con animación */
+    .icon-container {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 24px;
+      background-color: var(--azul-suave);
+      border: 2px solid #bfdbfe;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: pulseBlue 2.5s infinite ease-in-out;
+    }
+
+    .icon-container svg {
+      width: 38px;
+      height: 38px;
+      color: var(--azul-principal);
+      stroke-dasharray: 50;
+      stroke-dashoffset: 50;
+      animation: drawCheck 0.65s 0.25s forwards ease-out;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      color: var(--azul-principal);
+      margin-bottom: 12px;
+    }
+
+    p.subtitle {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--texto-secundario);
+      margin-bottom: 28px;
+    }
+
+    /* Caja interior con borde estilo fieldset de tu formulario */
+    .next-steps {
+      background-color: #ffffff;
+      border: 1px solid var(--borde-gris);
+      border-radius: 12px;
+      padding: 22px 24px;
+      text-align: left;
+      margin-bottom: 0;
+    }
+
+    .next-steps h2 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--azul-principal);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--borde-gris);
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 14px;
+      color: var(--texto-oscuro);
+      line-height: 1.5;
+    }
+
+    .step-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-number {
+      background-color: var(--azul-principal);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 12px;
+      min-width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    /* Animaciones */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes drawCheck {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    @keyframes pulseBlue {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(29, 99, 237, 0.15);
+      }
+      50% {
+        box-shadow: 0 0 0 10px rgba(29, 99, 237, 0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .thank-you-card {
+        padding: 32px 20px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="thank-you-card">
+    <div class="icon-container">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12"></polyline>
+      </svg>
+    </div>
+
+    <h1>¡Datos Recibidos con Éxito!</h1>
+    <p class="subtitle">
+      Gracias por completar el levantamiento técnico. Nuestro equipo de ingeniería ya cuenta con toda la información necesaria para evaluar tu proyecto de energía solar en Colombia.
+    </p>
+
+    <div class="next-steps">
+      <h2>¿Qué sigue ahora?</h2>
+      <div class="step-item">
+        <span class="step-number">1</span>
+        <span><strong>Análisis de consumo:</strong> Revisaremos tus cargas eléctricas, horas de respaldo y condiciones del inmueble.</span>
+      </div>
+      <div class="step-item">
+        <span class="step-number">2</span>
+        <span><strong>Dimensionamiento técnico:</strong> Calcularemos la cantidad exacta de paneles, inversor y baterías recomendados.</span>
+      </div>
+      <div class="step-item">
+        <span class="step-number">3</span>
+        <span><strong>Envío de cotización:</strong> Nos comunicaremos contigo con una propuesta clara y detallada.</span>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
