@@ -3,20 +3,52 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>COTIZACION SOLAR</title>
+  <title>Levantamiento Técnico Solar - Colombia</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header>
-    <h1>COTIZACION SOLAR</h1>
+    <h1>Levantamiento Técnico y Cotización Solar</h1>
     <p>Completa cada parte para evaluar tu proyecto de energía solar en Colombia.</p>
   </header>
 
   <main>
     <div id="wizard-progress"></div>
-    
-   <form id="solar-form" action="https://formspree.io/f/tu_codigo_aqui" method="POST" enctype="multipart/form-data">
+
+    <form id="solar-form" action="https://formspree.io/f/tu_codigo_aqui" method="POST">
+      <form id="solar-form" action="https://formspree.io/f/tu_codigo_aqui" method="POST">
+        <!-- PANTALLA DE AGRADECIMIENTO INTEGRADA (Oculta al inicio) -->
+    <div id="mensaje-exito" style="display: none; text-align: center; padding: 30px 16px;">
+      <div style="width: 72px; height: 72px; margin: 0 auto 20px; background: #eff6ff; border: 2px solid #bfdbfe; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#1d63ed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="width: 36px; height: 36px;">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+
+      <h2 style="color: #1d63ed; font-size: 24px; font-weight: 800; text-transform: uppercase; margin-bottom: 10px;">
+        ¡Datos Recibidos con Éxito!
+      </h2>
+      <p style="color: #64748b; font-size: 15px; line-height: 1.6; max-width: 480px; margin: 0 auto 26px;">
+        Gracias por completar el levantamiento técnico. Nuestro equipo ya tiene toda la información para evaluar tu proyecto de energía solar en Colombia.
+      </p>
+
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; text-align: left; max-width: 500px; margin: 0 auto;">
+        <h3 style="color: #1d63ed; font-size: 14px; font-weight: 700; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid #e2e8f0;">
+          ¿Qué sigue ahora?
+        </h3>
+        <p style="background: none; border: none; padding: 0; margin-bottom: 10px; font-size: 14px; color: #1e293b;">
+          <strong style="color: #1d63ed;">1. Análisis de consumo:</strong> Revisaremos tus cargas eléctricas, horas de respaldo y condiciones del inmueble.
+        </p>
+        <p style="background: none; border: none; padding: 0; margin-bottom: 10px; font-size: 14px; color: #1e293b;">
+          <strong style="color: #1d63ed;">2. Dimensionamiento técnico:</strong> Calcularemos la cantidad exacta de paneles, inversor y baterías recomendados.
+        </p>
+        <p style="background: none; border: none; padding: 0; margin-bottom: 0; font-size: 14px; color: #1e293b;">
+          <strong style="color: #1d63ed;">3. Envío de cotización:</strong> Nos comunicaremos contigo con una propuesta clara y detallada.
+        </p>
+      </div>
+    </div>
+  <input type="hidden" name="_next" value="https://cotizacionsolar.github.io/Cotizacion-Solar/gracias.html">
 
   <!-- Aquí sigue el resto de tus fieldsets -->
 
@@ -582,7 +614,7 @@
       <div id="wizard-nav">
         <button type="button" id="btn-prev">Anterior</button>
         <button type="button" id="btn-next">Siguiente</button>
-        <button type="submit" id="btn-submit">Enviar Cotizacion</button>
+        <button type="submit" id="btn-submit">Enviar levantamiento técnico</button>
       </div>
 
     </form>
@@ -709,6 +741,75 @@
       });
     })();
   </script>
+  <script>
+  window.addEventListener('DOMContentLoaded', () => {
+    const solarForm = document.getElementById('solar-form');
+    const progreso = document.getElementById('wizard-progress');
+    const mensajeExito = document.getElementById('mensaje-exito');
+
+    if (!solarForm) return;
+
+    solarForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+
+      if (solarForm.action.includes('tu_codigo_aqui')) {
+        alert('Recuerda poner tu código real de Formspree en el atributo action.');
+        return;
+      }
+
+      const btnSubmit = solarForm.querySelector('button[type="submit"], input[type="submit"]');
+      if (btnSubmit) {
+        btnSubmit.disabled = true;
+        if (btnSubmit.tagName === 'BUTTON') btnSubmit.textContent = 'Enviando...';
+        else btnSubmit.value = 'Enviando...';
+      }
+
+      const formData = new FormData(solarForm);
+      const datosLimpios = new URLSearchParams();
+
+      for (const [clave, valor] of formData.entries()) {
+        if (!(valor instanceof File) && valor.trim() !== '' && clave !== '_next') {
+          datosLimpios.append(clave, valor);
+        }
+      }
+
+      try {
+        const response = await fetch(solarForm.action, {
+          method: 'POST',
+          body: datosLimpios,
+          headers: {
+            'Accept': 'application/json',
+            'Content-Type': 'application/x-www-form-urlencoded'
+          }
+        });
+
+        if (response.ok) {
+          // Oculta el formulario y la barra de progreso, y muestra el mensaje ahí mismo
+          solarForm.style.display = 'none';
+          if (progreso) progreso.style.display = 'none';
+          mensajeExito.style.display = 'block';
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+          const errorData = await response.json();
+          alert('Error de Formspree: ' + (errorData.error || 'Verifica el código del formulario.'));
+          if (btnSubmit) {
+            btnSubmit.disabled = false;
+            if (btnSubmit.tagName === 'BUTTON') btnSubmit.textContent = 'Enviar';
+            else btnSubmit.value = 'Enviar';
+          }
+        }
+      } catch (err) {
+        alert('Error de conexión al enviar.');
+        if (btnSubmit) {
+          btnSubmit.disabled = false;
+          if (btnSubmit.tagName === 'BUTTON') btnSubmit.textContent = 'Enviar';
+          else btnSubmit.value = 'Enviar';
+        }
+      }
+    }, true);
+  });
+</script>
 
 </body>
 </html>
